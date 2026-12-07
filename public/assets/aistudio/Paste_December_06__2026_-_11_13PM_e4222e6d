@@ -1,0 +1,927 @@
+{
+  "schemaVersion": "1.0.0",
+  "grade": 11,
+  "curriculum": "Türkiye Yüzyılı Maarif Modeli - 11. Sınıf Sayısal Çekirdek",
+  "subjects": [
+    {
+      "id": "matematik",
+      "title": "Matematik",
+      "themeColor": "blue",
+      "icon": "function",
+      "description": "Trigonometri, analitik geometri, fonksiyon analizleri, çember-daire, uzay geometri ve olasılık.",
+      "units": [
+        {
+          "id": "mat-u1",
+          "order": 1,
+          "title": "Trigonometri",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 18,
+          "topics": [
+            {
+              "id": "mat-u1-t1",
+              "title": "Yönlü Açılar, Açı Ölçü Birimleri ve Birim Çember",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-birim-cember",
+                "title": "İnteraktif Birim Çember ve Esas Ölçü",
+                "engine": "svg",
+                "controls": ["Açı sürgüsü (-720° ile +720°)", "Derece / Radyan geçişi", "Tur animasyonu"],
+                "visuals": "Birim çember üzerinde dönen yarıçap vektörü, yay uzunluğu, sin/cos/tan/cot eksen izdüşümleri ve esas ölçü açısı.",
+                "miniTask": "Esas ölçüsü 150° olan negatif bir açı ayarla ve kosinüs işaretini gözlemle."
+              }
+            },
+            {
+              "id": "mat-u1-t2",
+              "title": "Trigonometrik Fonksiyonlar, Özdeşlikler ve Grafikler",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-mat-trigo-grafik",
+                "title": "Trigonometrik Dalga ve Periyot Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["f(x) = a·sin(b·x + c) + d katsayı sürgüleri", "Fonksiyon seçici (sin/cos/tan)"],
+                "visuals": "Birim çemberdeki noktanın hareketiyle eşzamanlı çizilen canlı sinüs/kosinüs grafiği, genlik ve periyot işaretçileri.",
+                "miniTask": "Periyodu pi olan ve genliği 2 birim olan bir sinüs dalgası oluştur."
+              }
+            },
+            {
+              "id": "mat-u1-t3",
+              "title": "Üçgende Trigonometrik Bağıntılar ve Ters Fonksiyonlar",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-ucgen-teorem",
+                "title": "Sinüs ve Kosinüs Teoremi Üçgen Stüdyosu",
+                "engine": "svg",
+                "controls": ["Sürüklenebilir A, B, C üçgen köşeleri", "Çevrel çember görünümü aç/kapa"],
+                "visuals": "Köşeler sürüklendikçe kenar uzunlukları, açılar, sinüs teoremi oranı (a/sinA = 2R) ve kosinüs teoremi eşitliği canlı hesaplanır.",
+                "miniTask": "Geniş açılı bir üçgen oluşturup kosinüs teoremindeki işaret değişimini incele."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mat-u2",
+          "order": 2,
+          "title": "Analitik Geometri",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 16,
+          "topics": [
+            {
+              "id": "mat-u2-t1",
+              "title": "Noktanın Analitik İncelenmesi",
+              "estimatedMinutes": 20,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-nokta-analitik",
+                "title": "Koordinat Düzlemi Mesafe ve Bölen Nokta Aracı",
+                "engine": "svg",
+                "controls": ["Sürüklenebilir A ve B noktaları", "Bölme oranı (k) sürgüsü"],
+                "visuals": "İki nokta arası uzaklık dik üçgeni, orta nokta ve belirli oranda içten/dıştan bölen P noktasının anlık koordinatları.",
+                "miniTask": "AB doğru parçasını 1:2 oranında içten bölen noktanın koordinatlarını görsel olarak doğrula."
+              }
+            },
+            {
+              "id": "mat-u2-t2",
+              "title": "Doğrunun Analitik İncelenmesi ve Konumları",
+              "estimatedMinutes": 35,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-mat-dogru-analitik",
+                "title": "Eğim, Paralellik, Diklik ve Noktanın Doğruya Uzaklığı",
+                "engine": "canvas",
+                "controls": ["d1 ve d2 doğruları için eğim (m) ve y-kesen (n) sürgüleri", "Serbest P noktası"],
+                "visuals": "İki doğrunun kesişim noktası, aralarındaki açı (m1·m2 = -1 olduğunda diklik işareti) ve P noktasından doğruya inen dikme uzunluğu.",
+                "miniTask": "Eğimi 2 olan doğruya dik ve (0,3) noktasından geçen doğruyu ayarla."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mat-u3",
+          "order": 3,
+          "title": "Fonksiyonlarda Uygulamalar",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 18,
+          "topics": [
+            {
+              "id": "mat-u3-t1",
+              "title": "Fonksiyon Grafikleri, Artan-Azalanlık ve Ortalama Değişim Hızı",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-degisim-hizi",
+                "title": "Ortalama Değişim Hızı ve Kesen Doğru Gezgini",
+                "engine": "canvas",
+                "controls": ["x1 ve x2 aralık sürgüleri", "Fonksiyon şablonu seçici"],
+                "visuals": "Eğri üzerinde artan (yeşil) ve azalan (kırmızı) bölgelerin renklendirilmesi, [x1, x2] aralığındaki kesen doğrunun eğimi.",
+                "miniTask": "Ortalama değişim hızının 0 olduğu simetrik bir [x1, x2] aralığı bul."
+              }
+            },
+            {
+              "id": "mat-u3-t2",
+              "title": "İkinci Dereceden Fonksiyonlar ve Grafikleri (Parabol)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-mat-parabol",
+                "title": "Parabol ve Diskriminant Stüdyosu",
+                "engine": "canvas",
+                "controls": ["a, b, c katsayı sürgüleri", "Tepe noktası formu a(x-r)²+k geçişi"],
+                "visuals": "Anlık çizilen parabol, simetri ekseni, tepe noktası T(r,k), x ekseni kesim noktaları ve canlı Delta (Δ) göstergesi.",
+                "miniTask": "Tepe noktası 4. bölgede olan ve x eksenini kesmeyen (Δ < 0) bir parabol oluştur."
+              }
+            },
+            {
+              "id": "mat-u3-t3",
+              "title": "Fonksiyonların Dönüşümleri ve Simetri",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-donusum",
+                "title": "Öteleme, Simetri ve Ölçekleme Dönüştürücüsü",
+                "engine": "canvas",
+                "controls": ["Yatay öteleme (h)", "Dikey öteleme (k)", "f(-x) ve -f(x) simetri anahtarları", "|f(x)| mutlak değer anahtarı"],
+                "visuals": "Orijinal f(x) grafiği kesikli çizgiyle sabit kalırken dönüştürülmüş grafiğin canlı kayma ve katlanma animasyonu.",
+                "miniTask": "f(x) grafiğini 3 birim sağa öteleyip x eksenine göre simetrisini al."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mat-u4",
+          "order": 4,
+          "title": "Denklem ve Eşitsizlik Sistemleri",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 14,
+          "topics": [
+            {
+              "id": "mat-u4-t1",
+              "title": "İkinci Dereceden İki Bilinmeyenli Denklem Sistemleri",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-denklem-sistemi",
+                "title": "Parabol-Doğru ve Eğri Kesişim Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["Parabol katsayıları", "Doğru eğim ve kaydırma sürgüleri"],
+                "visuals": "Parabol ile doğrunun kesiştiği (2 kök), teğet olduğu (çift katlı kök) ve kesişmediği durumların geometrik gösterimi.",
+                "miniTask": "Doğruyu parabolün koluna tam teğet olacak şekilde ayarla."
+              }
+            },
+            {
+              "id": "mat-u4-t2",
+              "title": "İkinci Dereceden Bir Bilinmeyenli Eşitsizlikler ve Sistemleri",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-mat-esitsizlik-tablo",
+                "title": "İnteraktif İşaret Tablosu ve Çözüm Kümesi",
+                "engine": "svg",
+                "controls": ["Kök konumları ve katlılık (tek/çift katlı kök) seçici", "Payda kökü (tanımsız) anahtarı", "Başkatsayı işareti"],
+                "visuals": "Sayı doğrusu üzerinde canlı işaret tablosu (+ / - bölgeleri), içi dolu/boş yuvarlaklar ve kesişen çözüm aralığı.",
+                "miniTask": "Çift katlı kök eklediğinde işaret tablosundaki geçiş davranışını gözlemle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mat-u5",
+          "order": 5,
+          "title": "Çember ve Daire",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 18,
+          "topics": [
+            {
+              "id": "mat-u5-t1",
+              "title": "Çemberin Temel Elemanları, Kiriş ve Teğet Özellikleri",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-cember-kiris",
+                "title": "Kiriş, Dikme ve Teğet Geometri Tahtası",
+                "engine": "svg",
+                "controls": ["Çember üzerinde sürüklenebilir A, B kiriş uçları", "Dışarıdan sürüklenebilir P teğet noktası"],
+                "visuals": "Merkezden kirişe inen dikmenin kirişi iki eş parçaya bölmesi, merkeze yaklaştıkça kirişin uzaması ve eşit teğet parçaları.",
+                "miniTask": "Kirişi merkeze yaklaştırarak maksimum uzunluğa (çap) ulaşmasını gözlemle."
+              }
+            },
+            {
+              "id": "mat-u5-t2",
+              "title": "Çemberde Açılar (Merkez, Çevre, Teğet-Kiriş, İç ve Dış Açı)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-mat-cember-aci",
+                "title": "Çemberde Açı-Yay İlişkisi Kaşifi",
+                "engine": "svg",
+                "controls": ["Açı türü seçici", "Çember üzerinde serbest hareket eden köşe noktaları"],
+                "visuals": "Aynı yayı gören çevre açının çember üzerinde hareket etse bile sabit kalması ve merkez açının tam yarısı olması.",
+                "miniTask": "Çapı gören çevre açının her konumda 90° olduğunu köşeyi sürükleyerek test et."
+              }
+            },
+            {
+              "id": "mat-u5-t3",
+              "title": "Dairenin Çevresi, Alanı ve Daire Dilimi",
+              "estimatedMinutes": 20,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-daire-dilimi",
+                "title": "Daire Dilimi ve Kesmesi Alan Hesaplayıcı",
+                "engine": "svg",
+                "controls": ["Yarıçap (r) sürgüsü", "Merkez açı (alpha) sürgüsü", "Daire kesmesi modu"],
+                "visuals": "Taralı daire dilimi, yay uzunluğu ve üçgen alanı çıkarılarak elde edilen daire kesmesinin canlı alan dökümü.",
+                "miniTask": "Yarıçapı 2 katına çıkardığında çevre ve alanın kaçar kat arttığını kıyasla."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mat-u6",
+          "order": 6,
+          "title": "Uzay Geometri ve Olasılık",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 16,
+          "topics": [
+            {
+              "id": "mat-u6-t1",
+              "title": "Katı Cisimler (Dik Dairesel Silindir, Koni ve Küre)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-mat-kati-cisim",
+                "title": "Silindir-Koni Açınım ve Hacim Karşılaştırıcısı",
+                "engine": "canvas",
+                "controls": ["Cisim seçici (Silindir/Koni/Küre)", "Yarıçap (r) ve Yükseklik (h)", "2D Açınım / 3D Kapalı kaydırıcısı"],
+                "visuals": "Silindir ve koninin 3 boyutlu dönebilen görünümünden düzlemsel açınıma yumuşak geçiş animasyonu; aynı taban-yükseklikte 1:3 hacim oranı.",
+                "miniTask": "Koni açınımındaki yan yüzey merkez açısının yarıçap ve ana doğruya bağlı değişimini gözlemle."
+              }
+            },
+            {
+              "id": "mat-u6-t2",
+              "title": "Koşullu Olasılık, Bağımsız ve Bileşik Olaylar",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-mat-kosullu-olasilik",
+                "title": "İnteraktif Venn Şeması ve Ağaç Diyagramı Simülatörü",
+                "engine": "svg",
+                "controls": ["Torbadaki renkli top sayıları", "Geri koymalı / Geri koymasız seçim", "1000 Deneme Hızlı Simülasyon butonu"],
+                "visuals": "Örnek uzayın koşula göre daralmasını vurgulayan Venn şeması, canlı olasılık ağacı ve deneysel-teorik olasılık karşılaştırması.",
+                "miniTask": "Geri koymasız çekimde ikinci çekimin olasılığının ilk sonuca nasıl bağlı olduğunu incele."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mat-u7",
+          "order": 7,
+          "title": "Üstel ve Logaritmik Fonksiyonlar (Maarif Tema Modülü)",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 16,
+          "topics": [
+            {
+              "id": "mat-u7-t1",
+              "title": "Üstel Fonksiyonlar, Logaritma ve Özellikleri",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-mat-ustel-log",
+                "title": "Üstel-Logaritmik Simetri (y = x) Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["Taban (a) sürgüsü (0<a<1 ve a>1)", "y = x simetri ekseni göster/gizle"],
+                "visuals": "f(x) = a^x ve tersi olan log_a(x) grafiklerinin y=x doğrusuna göre ayna simetrisi ve düşey/yatay asimptotlar.",
+                "miniTask": "Tabanı 1'den küçük (ör. 0.5) yaptığında her iki fonksiyonun azalanlığa geçişini gözlemle."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fizik",
+      "title": "Fizik",
+      "themeColor": "indigo",
+      "icon": "atom",
+      "description": "Kuvvet ve hareket, enerji-momentum, tork-denge, elektrik, manyetizma ve optik laboratuvarları.",
+      "units": [
+        {
+          "id": "fiz-u1",
+          "order": 1,
+          "title": "Kuvvet ve Hareket - I (Kinematik ve Dinamik)",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 20,
+          "topics": [
+            {
+              "id": "fiz-u1-t1",
+              "title": "Vektörler ve Bağıl Hareket",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-fiz-vektor-nehir",
+                "title": "Vektör Toplama ve Nehirde Bağıl Hareket Simülatörü",
+                "engine": "canvas",
+                "controls": ["Yüzücü hızı ve açısı", "Akıntı hızı (Va)", "Uç uca / Bileşenler görünümü"],
+                "visuals": "Nehirde karşı kıyıya geçen yüzücünün suya ve yere göre hız vektörleri, sürüklenme mesafesi ve karşıya geçme süresi.",
+                "miniTask": "Yüzücünün tam karşı noktadan çıkabilmesi için suya giriş açısını ayarla."
+              }
+            },
+            {
+              "id": "fiz-u1-t2",
+              "title": "Newton'un Hareket Yasaları ve Sürtünme Kuvveti",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-newton-egik",
+                "title": "Eğik Düzlem ve Serbest Cisim Diyagramı Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["Eğik düzlem açısı", "Kütle (m)", "Statik/Kinetik sürtünme katsayısı (k)", "Uygulanan dış kuvvet"],
+                "visuals": "Cisim üzerindeki mg·sinα, mg·cosα, normal (N) ve sürtünme (fs) vektörleri; canlı ivme ve hız göstergesi.",
+                "miniTask": "Cismin sabit hızla aşağı kaymasını sağlayan sürtünme katsayısını deneyerek bul."
+              }
+            },
+            {
+              "id": "fiz-u1-t3",
+              "title": "Bir Boyutta Sabit İvmeli Hareket ve Hareket Grafikleri",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-hareket-grafik",
+                "title": "Eşzamanlı x-t, v-t ve a-t Grafik Motoru",
+                "engine": "canvas",
+                "controls": ["İlk hız (v0)", "İvme (a)", "Başlat / Duraklat / Zaman kaydırıcısı"],
+                "visuals": "Pistte hareket eden aracın altında eşzamanlı çizilen konum-zaman, hız-zaman (altındaki alan = yer değiştirme) ve ivme-zaman grafikleri.",
+                "miniTask": "Önce yavaşlayıp duran sonra ters yönde hızlanan bir hareket oluştur."
+              }
+            },
+            {
+              "id": "fiz-u1-t4",
+              "title": "İki Boyutta Hareket (Serbest Düşme, Yatay ve Eğik Atış)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-atislar",
+                "title": "Atış Hareketleri Poligonu",
+                "engine": "canvas",
+                "controls": ["Atış türü", "İlk hız (v0)", "Açı (θ)", "Başlangıç yüksekliği (h)", "Yerçekimi (Dünya/Ay)"],
+                "visuals": "Parabolik yörünge, anlık sabit Vx ve değişen Vy hız vektörleri, h_max, uçuş süresi ve menzil işaretçileri.",
+                "miniTask": "Aynı ilk hızla 30° ve 60° atışlarını üst üste çizdirip menzillerini karşılaştır."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fiz-u2",
+          "order": 2,
+          "title": "Kuvvet ve Hareket - II (Enerji, Momentum, Tork ve Denge)",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 20,
+          "topics": [
+            {
+              "id": "fiz-u2-t1",
+              "title": "İş, Güç, Mekanik Enerji ve Enerjinin Korunumu",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-fiz-enerji-pisti",
+                "title": "Enerji Korunumu Kaykay ve Yay Pisti",
+                "engine": "canvas",
+                "controls": ["Bırakma yüksekliği", "Kütle", "Sürtünme (açık/kapalı)", "Yay sabiti (k)"],
+                "visuals": "Kinetik, potansiyel, esneklik ve ısı enerjisi canlı sütun grafikleriyle piste entegre hareket.",
+                "miniTask": "Sürtünmesiz ortamda toplam mekanik enerjinin her noktada sabit kaldığını doğrula."
+              }
+            },
+            {
+              "id": "fiz-u2-t2",
+              "title": "İtme, Çizgisel Momentum ve Çarpışmalar",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-carpisma",
+                "title": "Esnek ve Esnek Olmayan Çarpışma Masası",
+                "engine": "canvas",
+                "controls": ["m1, m2 kütleleri", "v1, v2 ilk hızları", "Esneklik katsayısı (0: Kenetlenme, 1: Tam Esnek)"],
+                "visuals": "Çarpışma öncesi ve sonrası hız vektörleri, toplam momentum ve toplam kinetik enerji karşılaştırma paneli.",
+                "miniTask": "Eşit kütleli iki cismin tam esnek çarpışmada hızlarını takas ettiğini gözlemle."
+              }
+            },
+            {
+              "id": "fiz-u2-t3",
+              "title": "Tork, Denge, Ağırlık Merkezi ve Basit Makineler",
+              "estimatedMinutes": 35,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-tork-denge",
+                "title": "Tahterevalli Tork ve Palanga Laboratuvarı",
+                "engine": "svg",
+                "controls": ["Çubuk üzerine sürüklenebilir ağırlıklar", "Destek noktası konumu", "Makara/Palanga sekmesi"],
+                "visuals": "Saat yönü ve tersi tork vektörleri, denge indikatörü ve kuvvet kazancı hesaplayıcısı.",
+                "miniTask": "Sol tarafa 2 birim uzağa 60 N koyup sağ taraftan sadece 20 N ile sistemi dengele."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fiz-u3",
+          "order": 3,
+          "title": "Elektrik",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 18,
+          "topics": [
+            {
+              "id": "fiz-u3-t1",
+              "title": "Elektriksel Kuvvet, Elektrik Alan ve Elektriksel Potansiyel",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-elektrik-alan",
+                "title": "Noktasal Yükler ve Elektrik Alan Çizgileri",
+                "engine": "canvas",
+                "controls": ["Pozitif/Negatif yük ekle-sürükle", "Test yükü (+q) sensörü", "Eşpotansiyel çizgileri aç/kapa"],
+                "visuals": "Yüklerin oluşturduğu dinamik elektrik alan vektör ızgarası, bileşke kuvvet okları ve sensör noktasındaki potansiyel (V).",
+                "miniTask": "İki yük arasında elektrik alanın sıfır olduğu noktayı test sensörüyle bul."
+              }
+            },
+            {
+              "id": "fiz-u3-t2",
+              "title": "Düzgün Elektrik Alan, Yüklü Paralel Levhalar ve Sığa (Kondansatörler)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-paralel-levha",
+                "title": "Paralel Levha Hızlandırıcısı ve Sığaç Lab",
+                "engine": "canvas",
+                "controls": ["Üreteç gerilimi (V)", "Levhalar arası uzaklık (d)", "Levha alanı (A)", "Dielektrik katsayısı (ε)"],
+                "visuals": "Levhalar arasında saparak hızlanan yüklü parçacık yörüngesi, sığa (C), depolanan yük (q) ve enerji göstergesi.",
+                "miniTask": "Pil bağlıyken levhaları uzaklaştırdığında sığa ve yükün nasıl değiştiğini gözlemle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fiz-u4",
+          "order": 4,
+          "title": "Manyetizma ve Alternatif Akım",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 18,
+          "topics": [
+            {
+              "id": "fiz-u4-t1",
+              "title": "Akımın Manyetik Etkisi ve Manyetik Kuvvet",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-manyetik-kuvvet",
+                "title": "Sağ El Kuralı ve Yüklü Parçacık Sapma Simülatörü",
+                "engine": "canvas",
+                "controls": ["Manyetik alan yönü (İçe ⊗ / Dışa ⊙)", "Manyetik alan şiddeti (B)", "Parçacık yükü (+/-/nötr) ve hızı"],
+                "visuals": "Manyetik alana giren yüklü parçacığın dairesel sapma yörüngesi (r = mv/qB) ve Lorentz kuvvet vektörü.",
+                "miniTask": "Parçacığın yörünge yarıçapını yarıya indirmek için B veya v değerini ayarla."
+              }
+            },
+            {
+              "id": "fiz-u4-t2",
+              "title": "Elektromanyetik İndüksiyon, Özindüksiyon, AC ve Transformatörler",
+              "estimatedMinutes": 35,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-faraday-trafo",
+                "title": "Faraday İndüksiyon Bobini ve Transformatör Tezgahı",
+                "engine": "canvas",
+                "controls": ["Sürüklenebilir mıknatıs", "Bobin sarım sayısı (Np, Ns)", "AC giriş gerilimi ve frekans"],
+                "visuals": "Mıknatıs hareket ettikçe sapan galvanometre ibresi, yanan ampul parlaklığı ve yükseltici/alçaltıcı transformatör gerilim oranı.",
+                "miniTask": "Mıknatısı bobin içinde sabit tuttuğunda indüksiyon akımının neden sıfır olduğunu gözlemle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fiz-u5",
+          "order": 5,
+          "title": "Optik (Maarif 11. Sınıf Modülü)",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 18,
+          "topics": [
+            {
+              "id": "fiz-u5-t1",
+              "title": "Aydınlanma, Gölge ve Küresel Aynalar",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-ayna-optik",
+                "title": "Çukur ve Tümsek Ayna Işın İzleme Masası",
+                "engine": "svg",
+                "controls": ["Ayna türü (Çukur/Tümsek)", "Odak uzaklığı (f)", "Sürüklenebilir cisim konumu ve boyu"],
+                "visuals": "Özel ışınların canlı yansıması, gerçek/sanal görüntü oluşumu, büyütme oranı ve düz/ters durum etiketi.",
+                "miniTask": "Cismi çukur aynada odak ile tepe noktası arasına taşıyıp sanal görüntüyü incele."
+              }
+            },
+            {
+              "id": "fiz-u5-t2",
+              "title": "Işığın Kırılması, Tam Yansıma ve Mercekler",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-fiz-kirilma-mercek",
+                "title": "Snell Yasası ve Mercek Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["Ortam kırıcılık indisleri (n1, n2)", "Gelme açısı", "İnce/Kalın kenarlı mercek modu"],
+                "visuals": "Kırılan ve yansıyan lazer ışını, sınır açısı aşıldığında tam yansıma efekti ve mercekte görüntü çizimi.",
+                "miniTask": "Sudan havaya geçen ışın için sınır açısını bularak tam yansımayı başlat."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kimya",
+      "title": "Kimya",
+      "themeColor": "amber",
+      "icon": "flask",
+      "description": "Modern atom teorisi, gazlar, çözeltiler, termokimya, tepkime hızı ve kimyasal/sulu çözelti dengeleri.",
+      "units": [
+        {
+          "id": "kim-u1",
+          "order": 1,
+          "title": "Modern Atom Teorisi",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 20,
+          "topics": [
+            {
+              "id": "kim-u1-t1",
+              "title": "Atomun Kuantum Modeli, Kuantum Sayıları ve Elektron Dizilimi",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-kim-orbital-dizilim",
+                "title": "İnteraktif Orbital Dolum ve Kuantum Sayısı Oluşturucu",
+                "engine": "svg",
+                "controls": ["Atom numarası (1-36)", "Elektron ekle/çıkar", "Aufbau / Hund / Pauli kural kontrolcüsü"],
+                "visuals": "s, p, d orbital kutucuklarına spin oklarıyla yerleşen elektronlar, n-l-ml-ms değerleri ve Cr(24)/Cu(29) küresel simetri uyarısı.",
+                "miniTask": "Azot (7) atomunda Hund kuralına uygun yarı dolu orbital dizilimini tamamla."
+              }
+            },
+            {
+              "id": "kim-u1-t2",
+              "title": "Periyodik Sistem, Periyodik Özellikler ve Yükseltgenme Basamakları",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-kim-periyodik-harita",
+                "title": "Isı Haritalı Periyodik Özellikler Kaşifi",
+                "engine": "svg",
+                "controls": ["Özellik filtresi (Atom Yarıçapı, İyonlaşma Enerjisi, Elektronegatiflik, Metalik Aktiflik)", "İki element karşılaştırma seçici"],
+                "visuals": "Seçilen özelliğe göre renk yoğunluğu değişen interaktif periyodik tablo ve 2A-3A / 5A-6A iyonlaşma enerjisi kırılma grafiği.",
+                "miniTask": "Aynı periyotta soldan sağa gidildikçe 2A ve 5A istisnalarının grafikteki tepe noktalarını bul."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kim-u2",
+          "order": 2,
+          "title": "Gazlar ve Sıvı Çözeltiler",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 20,
+          "topics": [
+            {
+              "id": "kim-u2-t1",
+              "title": "Gaz Yasaları, İdeal Gaz Denklemi ve Kinetik Teori",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-kim-gaz-piston",
+                "title": "Hareketli Piston ve Gaz Molekülleri Simülatörü",
+                "engine": "canvas",
+                "controls": ["Sıcaklık (T)", "Hacim/Piston kilidi (V)", "Mol sayısı (n)", "Gaz türü (He/O2 difüzyon yarışı)"],
+                "visuals": "Kap içinde çarpışan moleküller, anlık manometre basıncı (P), PV=nRT canlı göstergesi ve Graham difüzyon hızı karşılaştırması.",
+                "miniTask": "Sabit hacimde sıcaklığı Kelvin cinsinden 2 katına çıkarıp basıncın değişimini doğrula."
+              }
+            },
+            {
+              "id": "kim-u2-t2",
+              "title": "Çözücü-Çözünen Etkileşimleri, Derişim Birimleri ve Koligatif Özellikler",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-kim-koligatif",
+                "title": "Çözelti Hazırlama ve Kaynama/Donma Noktası Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["Çözünen seçici (Şeker, NaCl, MgCl2)", "Mol miktarı", "Su hacmi", "Isıtıcı/Soğutucu"],
+                "visuals": "İyonlaşma tanecik görünümü, Molarite/Molalite göstergesi ve saf suya göre kaynama noktası yükselmesi / donma noktası alçalması termometresi.",
+                "miniTask": "Eşit molalitede NaCl ve şeker çözeltilerinin kaynama noktası farkını iyon sayısıyla ilişkilendir."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kim-u3",
+          "order": 3,
+          "title": "Kimyasal Tepkimelerde Enerji (Termokimya)",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 16,
+          "topics": [
+            {
+              "id": "kim-u3-t1",
+              "title": "Tepkime Entalpisi, Endotermik-Ekzotermik Süreçler ve Hess Yasası",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-kim-entalpi-hess",
+                "title": "Potansiyel Enerji Diyagramı ve Hess Yasası Yapbozu",
+                "engine": "svg",
+                "controls": ["Giren ve Ürün enerji seviyeleri", "Alt tepkimeleri ters çevirme / katsayıyla çarpma butonları"],
+                "visuals": "Canlı Potansiyel Enerji - Tepkime Koordinatı grafiği, ΔH ok yönü ve alt tepkimelerin toplanarak hedef tepkimeye dönüşümü.",
+                "miniTask": "Verilen 2 ara tepkimeyi doğru ters çevirip çarparak hedef tepkimenin ΔH değerini bul."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kim-u4",
+          "order": 4,
+          "title": "Kimyasal Tepkimelerde Hız",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 18,
+          "topics": [
+            {
+              "id": "kim-u4-t1",
+              "title": "Çarpışma Teorisi, Tepkime Hızı ve Hıza Etki Eden Faktörler",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-kim-hiz-katalizor",
+                "title": "Çarpışma Odası ve Maxwell-Boltzmann Dağılımı",
+                "engine": "canvas",
+                "controls": ["Sıcaklık sürgüsü", "Derişim", "Temas yüzeyi (Toz/Parça)", "Katalizör ekle anahtarı"],
+                "visuals": "Etkili çarpışma animasyonu ile eşzamanlı güncellenen kinetik enerji dağılım eğrisi ve katalizörün eşik enerjisini (Ea) düşürmesi.",
+                "miniTask": "Katalizör eklediğinde ΔH değişmeden eşik enerjisini aşan tanecik sayısının nasıl arttığını gözlemle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kim-u5",
+          "order": 5,
+          "title": "Kimyasal Denge",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 16,
+          "topics": [
+            {
+              "id": "kim-u5-t1",
+              "title": "Kimyasal Denge, Denge Sabiti (Kc/Kp) ve Le Chatelier İlkesi",
+              "estimatedMinutes": 35,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-kim-le-chatelier",
+                "title": "Le Chatelier Dinamik Denge Reaktörü",
+                "engine": "canvas",
+                "controls": ["Madde ekle/çek", "Hacim (Basınç) değiştir", "Sıcaklık artır/azalt", "Tepkime seçici (Haber süreci vb.)"],
+                "visuals": "İleri ve geri hız grafikleri (Vileri = Vgeri), derişim-zaman kırılma grafiği ve denge yönü oku (sağa/sola kayma) + Kc değişim uyarısı.",
+                "miniTask": "Ekzotermik bir denge tepkimesinde sıcaklığı artırarak Kc değerinin azalışını gözlemle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kim-u6",
+          "order": 6,
+          "title": "Sulu Çözelti Dengeleri",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 20,
+          "topics": [
+            {
+              "id": "kim-u6-t1",
+              "title": "Asit-Baz Dengesi, pH/pOH, Tampon Çözeltiler ve Titrasyon",
+              "estimatedMinutes": 35,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-kim-titrasyon",
+                "title": "Sanal Büret ve Asit-Baz Titrasyon Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["Büret damlatma musluğu", "Asit/Baz türü (Kuvvetli/Zayıf)", "İndikatör seçici (Fenolftalein, Metil Oranj)"],
+                "visuals": "Damla eklendikçe renk değiştiren erlenmayer, anlık pH metre ve eşdeğerlik noktasında dikleşen canlı titrasyon eğrisi.",
+                "miniTask": "Kuvvetli asidi kuvvetli bazla titre ederek pH = 7 eşdeğerlik noktasını yakala."
+              }
+            },
+            {
+              "id": "kim-u6-t2",
+              "title": "Çözünürlük Dengesi (Kçç) ve Ortak İyon Etkisi",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-kim-kcc-ortak-iyon",
+                "title": "Çökelme ve Ortak İyon Simülatörü",
+                "engine": "canvas",
+                "controls": ["Az çözünen tuz seçici (AgCl, PbI2)", "Ortak iyon ekleme sürgüsü", "Sıcaklık"],
+                "visuals": "Dipteki katı ile çözeltideki iyonlar arasındaki dinamik çözünme-çökelme dengesi ve Qçç / Kçç karşılaştırma çubuğu.",
+                "miniTask": "AgCl çözeltisine NaCl ekleyerek ortak iyon etkisiyle çökelmenin artmasını gözlemle."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biyoloji",
+      "title": "Biyoloji",
+      "themeColor": "emerald",
+      "icon": "dna",
+      "description": "İnsan fizyolojisi, sistemlerin homeostazi uyumu, sinir-endokrin kontrol ve komünite/popülasyon ekolojisi.",
+      "units": [
+        {
+          "id": "biyo-u1",
+          "order": 1,
+          "title": "Denetleyici ve Düzenleyici Sistemler",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 24,
+          "topics": [
+            {
+              "id": "biyo-u1-t1",
+              "title": "Sinir Sistemi Yapısı, İmpuls İletimi ve Merkezi-Çevresel Sinir Sistemi",
+              "estimatedMinutes": 35,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-aksiyon-potansiyeli",
+                "title": "Nöron İmpuls İletimi ve Aksiyon Potansiyeli Laboratuvarı",
+                "engine": "canvas",
+                "controls": ["Uyarı şiddeti sürgüsü (Eşik değer testi)", "Miyelin kılıf (Var/Yok)", "Sinaps nörotransmitter görünümü"],
+                "visuals": "Akson boyunca açılıp kapanan Na+/K+ kapıları, canlı -70mV / +40mV aksiyon potansiyeli grafiği ve Ranvier boğumlarında atlamalı iletim.",
+                "miniTask": "Eşik değerin altında ve üstünde uyarı vererek 'Ya Hep Ya Hiç' prensibini kanıtla."
+              }
+            },
+            {
+              "id": "biyo-u1-t2",
+              "title": "Endokrin Sistem, Hormonlar ve Geri Bildirim (Feedback)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-hormon-feedback",
+                "title": "Kan Şekeri ve Tiroid Negatif Geri Bildirim Simülatörü",
+                "engine": "svg",
+                "controls": ["Senaryo seçici (Yemek Yeme / Açlık / Stres)", "İnsülin-Glukagon veya Hipofiz-Tiroid döngüsü"],
+                "visuals": "Kandaki glikoz yükseldikçe pankreastan salınan insülinin karaciğerde glikojen depolamasını gösteren canlı döngü diyagramı.",
+                "miniTask": "Yüksek karbonhidratlı öğün sonrası kan şekerinin normale dönüş basamaklarını sırayla takip et."
+              }
+            },
+            {
+              "id": "biyo-u1-t3",
+              "title": "Duyu Organları (Göz, Kulak, Burun, Dil, Deri)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-goz-kusurlari",
+                "title": "Göz Uyumu ve Görme Kusurları Düzeltme Stüdyosu",
+                "engine": "svg",
+                "controls": ["Cisim mesafesi (Yakın/Uzak)", "Göz kusuru (Normal, Miyop, Hipermetrop, Astigmat)", "Düzeltici mercek tak (İnce/Kalın)"],
+                "visuals": "Göz merceğinin kalınlaşıp incelmesi, ışınların sarı beneğin önüne/arkasına düşmesi ve uygun gözlükle görüntünün netleşmesi.",
+                "miniTask": "Miyop bir gözde görüntünün retinaya tam düşmesi için doğru mercek türünü seç."
+              }
+            }
+          ]
+        },
+        {
+          "id": "biyo-u2",
+          "order": 2,
+          "title": "Destek-Hareket ve Sindirim Sistemleri",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 22,
+          "topics": [
+            {
+              "id": "biyo-u2-t1",
+              "title": "Destek ve Hareket Sistemi (İskelet ve Kas Kasılması)",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-sarkomer",
+                "title": "Huxley Kayan İplikler (Sarkomer) Kasılma Simülatörü",
+                "engine": "svg",
+                "controls": ["Kasılma / Gevşeme sürgüsü", "Ca++ ve ATP göstergesi"],
+                "visuals": "Z çizgilerinin yaklaşması, H bandı ve I bandının daralması, A bandı ile aktin-miyozin boylarının sabit kalmasının canlı ölçümü.",
+                "miniTask": "Tam kasılma anında boyu değişmeyen bant ve proteinleri simülasyondan tespit et."
+              }
+            },
+            {
+              "id": "biyo-u2-t2",
+              "title": "Sindirim Sistemi, Enzimler ve Besinlerin Emilimi",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-sindirim-yolculugu",
+                "title": "Sindirim Kanalı pH ve Enzim Takip Laboratuvarı",
+                "engine": "svg",
+                "controls": ["Besin seçici (Nişasta, Protein, Yağ)", "Organ adım ilerletici (Ağız -> Mide -> İnce Bağırsak)"],
+                "visuals": "Her organdaki pH değeri, aktifleşen enzimler (Amilaz, Pepsin, Lipaz vb.), safra etkisi ve villuslardan kan/lenf kılcallarına emilim.",
+                "miniTask": "Protein ve yağın kimyasal sindiriminin başladığı ve bittiği organları pH değerleriyle eşleştir."
+              }
+            }
+          ]
+        },
+        {
+          "id": "biyo-u3",
+          "order": 3,
+          "title": "Dolaşım, Bağışıklık, Solunum ve Üriner Sistemler",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 24,
+          "topics": [
+            {
+              "id": "biyo-u3-t1",
+              "title": "Dolaşım Sistemi (Kalp, Damarlar, Starling Hipotezi ve Lenf)",
+              "estimatedMinutes": 35,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-starling-kalp",
+                "title": "Kalp Döngüsü ve Starling Hipotezi Kılcal Damar Labı",
+                "engine": "canvas",
+                "controls": ["Nabız hızı", "Kan basıncı ve Protein ozmotik basıncı sürgüleri", "Büyük/Küçük dolaşım görünümü"],
+                "visuals": "Atardamar ucunda süzülme, toplardamar ucunda geri emilim okları; basınç bozulduğunda doku sıvısında ödem oluşumu simülasyonu.",
+                "miniTask": "Kanın ozmotik basıncını düşürerek ödem oluşum mekanizmasını gözlemle."
+              }
+            },
+            {
+              "id": "biyo-u3-t2",
+              "title": "Bağışıklık Sistemi (Savunma Hatları, Aşı ve Serum)",
+              "estimatedMinutes": 25,
+              "quizCount": 8,
+              "simulation": {
+                "id": "sim-biyo-bagisiklik-grafik",
+                "title": "Birincil ve İkincil Bağışıklık Antikor Simülatörü",
+                "engine": "canvas",
+                "controls": ["Antijen X 1. temas", "Antijen X 2. temas (Hafıza)", "Aşı vs Serum uygulama butonları"],
+                "visuals": "Zamanla kandaki antikor derişimi eğrisi, B/T lenfosit aktivasyonu ve hafıza hücrelerinin ikinci temastaki hızlı yanıtı.",
+                "miniTask": "Aşı ve serumun antikor grafiğindeki etki süresi ve başlangıç hızı farkını kıyasla."
+              }
+            },
+            {
+              "id": "biyo-u3-t3",
+              "title": "Solunum Sistemi, Soluk Alıp Verme ve Gazların Taşınımı",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-solunum-alveol",
+                "title": "Diyafram Mekaniği ve Alveol Gaz Değişimi Simülatörü",
+                "engine": "canvas",
+                "controls": ["Soluk Al / Soluk Ver", "Egzersiz şiddeti (CO2 artışı ve Bohr etkisi)"],
+                "visuals": "Diyaframın düzleşmesi/kubbeleşmesi, göğüs içi hacim-basınç göstergesi ve alyuvarda O2/HCO3- taşınım reaksiyonları.",
+                "miniTask": "Egzersiz şiddetini artırarak kan pH'ı düşüşünün hemoglobin O2 bırakımına (Bohr kayması) etkisini gör."
+              }
+            },
+            {
+              "id": "biyo-u3-t4",
+              "title": "Üriner (Boşaltım) Sistemi ve Nefronda İdrar Oluşumu",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-nefron",
+                "title": "İnteraktif Nefron Süzülme, Geri Emilim ve Salgılama Haritası",
+                "engine": "svg",
+                "controls": ["Su tüketimi (ADH seviyesi)", "Tuz alımı (Aldosteron)", "Madde takip filtresi (Glikoz, Üre, Su, Na+)"],
+                "visuals": "Glomerulus, Bowman kapsülü, Proksimal tüp, Henle kulpu, Distal tüp ve toplama kanalında seçilen maddenin yüzdelik hareketi.",
+                "miniTask": "Susuz kalma modunu açarak ADH artışının idrar yoğunluğuna etkisini incele."
+              }
+            }
+          ]
+        },
+        {
+          "id": "biyo-u4",
+          "order": 4,
+          "title": "Üreme, Gelişme ve Ekoloji",
+          "unitExamQuestionCount": 15,
+          "parollaWordCount": 22,
+          "topics": [
+            {
+              "id": "biyo-u4-t1",
+              "title": "İnsan Üreme Sistemi, Menstrual Döngü ve Embriyonik Gelişim",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-menstrual-dongu",
+                "title": "28 Günlük Menstrual Döngü Hormon ve Endometriyum Grafiği",
+                "engine": "canvas",
+                "controls": ["Gün kaydırıcısı (1 - 28. gün)", "Hormon katmanları (FSH, LH, Östrojen, Progesteron)"],
+                "visuals": "Gün ilerledikçe folikül gelişimi, 14. günde LH pikiyle ovulasyon, korpus luteum oluşumu ve rahim duvarı kalınlığı.",
+                "miniTask": "Ovulasyonu tetikleyen hormon pikini gün kaydırıcısıyla tam olarak işaretle."
+              }
+            },
+            {
+              "id": "biyo-u4-t2",
+              "title": "Komünite ve Popülasyon Ekolojisi",
+              "estimatedMinutes": 30,
+              "quizCount": 10,
+              "simulation": {
+                "id": "sim-biyo-populasyon-ekoloji",
+                "title": "J-Tipi / S-Tipi Büyüme ve Av-Avcı Dinamikleri Simülatörü",
+                "engine": "canvas",
+                "controls": ["Taşıma kapasitesi (K)", "Doğum/Ölüm oranı", "Av-Avcı etkileşim modu (Tavşan-Vaşak)", "Çevre direnci"],
+                "visuals": "Zamanla değişen popülasyon büyüme eğrisi (S ve J eğrileri), yaş piramidi değişimi ve dalgalı av-avcı grafiği.",
+                "miniTask": "Taşıma kapasitesini düşürerek popülasyonun denge evresine geçişini gözlemle."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

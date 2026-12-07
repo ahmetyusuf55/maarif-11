@@ -1,0 +1,591 @@
+import type { Subject } from '../../core/models/curriculum.models';
+import {
+  KIM_T1_K1_CONTENT,
+  KIM_T1_K2_CONTENT,
+  KIM_T1_K3_CONTENT,
+  KIM_T1_K4_CONTENT,
+  KIM_T1_MATCHING_PAIRS,
+  KIM_T1_PAROLLA_ITEMS,
+  KIM_T1_TRUE_FALSE_CARDS,
+  KIM_T1_UNIT_EXAM_QUESTIONS,
+} from './tema-1-etkilesim.data';
+import {
+  KIM_T2_K1_CONTENT,
+  KIM_T2_K2_CONTENT,
+  KIM_T2_K3_CONTENT,
+  KIM_T2_K4_CONTENT,
+  KIM_T2_K5_CONTENT,
+  KIM_T2_MATCHING_PAIRS,
+  KIM_T2_PAROLLA_ITEMS,
+  KIM_T2_TRUE_FALSE_CARDS,
+  KIM_T2_UNIT_EXAM_QUESTIONS,
+} from './tema-2-cesitlilik.data';
+import {
+  KIM_T3_K1_CONTENT,
+  KIM_T3_K2_CONTENT,
+  KIM_T3_K3_CONTENT,
+  KIM_T3_MATCHING_PAIRS,
+  KIM_T3_PAROLLA_ITEMS,
+  KIM_T3_TRUE_FALSE_CARDS,
+  KIM_T3_UNIT_EXAM_QUESTIONS,
+} from './tema-3-surdurulebilirlik.data';
+
+export const KIMYA_SUBJECT: Subject = {
+  id: 'kimya',
+  title: 'Kimya',
+  grade: 11,
+  curriculum: 'Türkiye Yüzyılı Maarif Modeli (TYMM)',
+  weeklyHours: 4,
+  totalHours: 138,
+  themeColor: 'amber',
+  icon: 'flask',
+  description:
+    'Makroskopik-alt mikro-sembolik temsil geçişi, deneysel veri tablosu okuma, bilimsel sorgulama ve sürdürülebilirlik farkındalığı.',
+  maarifPedagogy: {
+    style:
+      'Makroskopik-alt mikro-sembolik temsil geçişi, deneysel veri tablosu okuma, bilimsel sorgulama ve sürdürülebilirlik farkındalığı.',
+    lessonFlow: [
+      'Köprü Kurma (Deney/Olay)',
+      'Alt Mikro Tanecik Modeli',
+      'Veriye Dayalı Hesaplama ve İlke',
+      'Çevre ve Sürdürülebilirlik Bağlantısı',
+    ],
+  },
+  units: [
+    {
+      id: 'kim-t1',
+      subjectId: 'kimya',
+      order: 1,
+      title: '1. Tema: Etkileşim',
+      officialName: '1. Tema: Etkileşim',
+      hours: 48,
+      outcomesRange: 'KİM.11.1.1 - KİM.11.1.8',
+      unitExamQuestionCount: KIM_T1_UNIT_EXAM_QUESTIONS.length,
+      parollaWordCount: KIM_T1_PAROLLA_ITEMS.length,
+      unitExamQuestions: KIM_T1_UNIT_EXAM_QUESTIONS,
+      parollaItems: KIM_T1_PAROLLA_ITEMS,
+      matchingPairs: KIM_T1_MATCHING_PAIRS,
+      trueFalseCards: KIM_T1_TRUE_FALSE_CARDS,
+      topics: [
+        {
+          id: 'kim-t1-k1',
+          unitId: 'kim-t1',
+          subjectId: 'kimya',
+          order: 1,
+          title: 'Enerji: Fiziksel-Kimyasal Olaylarda Enerji Değişimi ve Enerji Kaynakları',
+          keyConcepts: [
+            'endotermik',
+            'ekzotermik',
+            'entalpi değişimi',
+            'yanma tepkimesi',
+            'yakıt verimliliği',
+            'kalori',
+            'potansiyel enerji diyagramı',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Doğal gaz, kömür ve hidrojen gazından hangisi gram başına daha fazla enerji verir ve çevreye etkisi nasıldır?',
+            skillFocus:
+              'Enerji değişimi deneyi tasarlama, yanma tepkimeleri üzerinden yakıtların ve besinlerin enerji kaynağı olma potansiyelini hipotezlerle test etme.',
+          },
+          estimatedMinutes: 30,
+          quizCount: KIM_T1_K1_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-kalorimetre',
+            title: 'Sanal Kalorimetre ve Yakıt Enerjisi Laboratuvarı',
+            engine: 'canvas',
+            controls: [
+              'Yakıt seçici (Metan, Etanol, Hidrojen)',
+              'Su miktarı',
+              'Başlat/Yak butonu',
+            ],
+            visuals:
+              'Su sıcaklığı termometre artışı, salınan ısı (kJ/g) ve CO2 emisyonu karşılaştırma grafiği.',
+          },
+          blocks: KIM_T1_K1_CONTENT.blocks,
+          questions: KIM_T1_K1_CONTENT.questions ?? [],
+          matchingPairs: KIM_T1_K1_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T1_K1_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t1-k2',
+          unitId: 'kim-t1',
+          subjectId: 'kimya',
+          order: 2,
+          title: 'Bağ Enerjileri ve Standart Oluşum Entalpileri ile Tepkime Entalpisi',
+          keyConcepts: [
+            'bağ enerjisi',
+            'bağ kırılması',
+            'bağ oluşumu',
+            'standart oluşum entalpisi',
+            'standart tepkime entalpisi (ΔH°)',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Bir tepkimeyi laboratuvarda yakmadan, sadece moleküllerdeki bağ kuvvetlerine bakarak ısı verip vermeyeceğini önceden bilebilir miyiz?',
+            skillFocus:
+              'Kırılan-oluşan bağ enerjilerinden tümevarımla ΔH modeli oluşturma ve standart oluşum entalpi verileriyle tahmin yapma.',
+          },
+          estimatedMinutes: 30,
+          quizCount: KIM_T1_K2_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-bag-entalpi',
+            title: 'Bağ Kırılma-Oluşma ve Entalpi Hesaplama Stüdyosu',
+            engine: 'svg',
+            controls: [
+              'Tepkime seçici',
+              'Bağları kır / Yeni bağları oluştur adım kaydırıcısı',
+            ],
+            visuals:
+              'Alt mikro düzeyde atomların ayrılıp yeniden bağlanması ve eşzamanlı potansiyel enerji basamakları (ΔH = ΣKırılan - ΣOluşan).',
+          },
+          blocks: KIM_T1_K2_CONTENT.blocks,
+          questions: KIM_T1_K2_CONTENT.questions ?? [],
+          matchingPairs: KIM_T1_K2_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T1_K2_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t1-k3',
+          unitId: 'kim-t1',
+          subjectId: 'kimya',
+          order: 3,
+          title: 'Kimyasal Tepkimelerde Hız: Çarpışma Teorisi ve Ortalama Hız',
+          keyConcepts: [
+            'çarpışma teorisi',
+            'etkin çarpışma',
+            'aktivasyon enerjisi (Ea)',
+            'aktifleşmiş kompleks',
+            'ortalama tepkime hızı',
+            'derişim-zaman',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Demirin paslanması yıllar sürerken kibritin yanması neden saniyeler içinde gerçekleşir?',
+            skillFocus:
+              'Alt mikro çarpışma gösterimlerinden tepkime şartlarını kanıtlama ve zaman aralıklarına göre ortalama hız hesaplama.',
+          },
+          estimatedMinutes: 30,
+          quizCount: KIM_T1_K3_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-carpisma-hiz',
+            title: 'Alt Mikro Çarpışma Odası ve Ortalama Hız Grafiği',
+            engine: 'canvas',
+            controls: [
+              'Tanecik kinetik enerjisi',
+              'Çarpışma açısı görünümü',
+              'Zaman aralığı [t1, t2] seçici',
+            ],
+            visuals:
+              'Yeterli enerji ve doğru doğrultudaki etkin çarpışmaların ürüne dönüşümü ve canlı derişim-zaman eğrisi.',
+          },
+          blocks: KIM_T1_K3_CONTENT.blocks,
+          questions: KIM_T1_K3_CONTENT.questions ?? [],
+          matchingPairs: KIM_T1_K3_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T1_K3_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t1-k4',
+          unitId: 'kim-t1',
+          subjectId: 'kimya',
+          order: 4,
+          title: 'Tepkime Hızına Etki Eden Faktörler ve Deneysel Hız Denklemi',
+          keyConcepts: [
+            'tepken cinsi',
+            'derişim',
+            'sıcaklık',
+            'temas yüzeyi',
+            'katalizör',
+            'hız sabiti (k)',
+            'hız denklemi',
+            'tepkime derecesi',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Küp şeker mi yoksa pudra şekeri mi daha hızlı çözünür/reaksiyona girer? Bir deney tablosuna bakıp hız denklemini nasıl çıkarırız?',
+            skillFocus:
+              'Değişken kontrolü yaparak hız faktörlerini sorgulama ve hazır başlangıç hızı veri setlerinden tek basamaklı hız denklemini bulma.',
+          },
+          estimatedMinutes: 35,
+          quizCount: KIM_T1_K4_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-hiz-faktor-deney',
+            title: 'Katalizör, Sıcaklık ve Veri Tablosu Hız Laboratuvarı',
+            engine: 'canvas',
+            controls: [
+              'Sıcaklık',
+              'Derişim',
+              'Katı tanecik boyutu (Blok/Toz)',
+              'Katalizör ekle/çıkar',
+            ],
+            visuals:
+              'Maxwell-Boltzmann eşik enerjisi dağılımı + potansiyel enerji eğrisinde Ea düşüşü + deneysel veri tablosu üreteci.',
+          },
+          blocks: KIM_T1_K4_CONTENT.blocks,
+          questions: KIM_T1_K4_CONTENT.questions ?? [],
+          matchingPairs: KIM_T1_K4_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T1_K4_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+      ],
+    },
+    {
+      id: 'kim-t2',
+      subjectId: 'kimya',
+      order: 2,
+      title: '2. Tema: Çeşitlilik',
+      officialName: '2. Tema: Çeşitlilik',
+      hours: 70,
+      outcomesRange: 'KİM.11.2.1 - KİM.11.2.14',
+      unitExamQuestionCount: KIM_T2_UNIT_EXAM_QUESTIONS.length,
+      parollaWordCount: KIM_T2_PAROLLA_ITEMS.length,
+      unitExamQuestions: KIM_T2_UNIT_EXAM_QUESTIONS,
+      parollaItems: KIM_T2_PAROLLA_ITEMS,
+      matchingPairs: KIM_T2_MATCHING_PAIRS,
+      trueFalseCards: KIM_T2_TRUE_FALSE_CARDS,
+      topics: [
+        {
+          id: 'kim-t2-k1',
+          unitId: 'kim-t2',
+          subjectId: 'kimya',
+          order: 1,
+          title: 'Denge: Tersinir Tepkimeler, Denge Sabiti (Kc) ve Tepkime Oranı (Qc)',
+          keyConcepts: [
+            'tersinir tepkime',
+            'dinamik denge',
+            'fiziksel denge',
+            'kimyasal denge',
+            'denge sabiti (Kc)',
+            'tepkime oranı (Qc)',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Kapalı bir su şişesinde buharlaşma durmuş gibi görünürken moleküler düzeyde gerçekten hiçbir şey olmuyor mu?',
+            skillFocus:
+              'Dinamik dengeyi alt mikro düzeyde kavrama, denge sabiti ifadesi yazma ve Qc ile Kc karşılaştırarak tepkime yönünü tahmin etme.',
+          },
+          estimatedMinutes: 30,
+          quizCount: KIM_T2_K1_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-dinamik-denge',
+            title: 'Dinamik Denge ve Qc / Kc Yön Bulucu',
+            engine: 'canvas',
+            controls: [
+              'Başlangıç giren/ürün derişimleri',
+              'İleri-geri hız grafiği görünümü',
+            ],
+            visuals:
+              'İleri ve geri hızlar eşitlendiğinde derişimlerin sabitlenmesi; Qc < Kc, Qc = Kc, Qc > Kc canlı göstergesi.',
+          },
+          blocks: KIM_T2_K1_CONTENT.blocks,
+          questions: KIM_T2_K1_CONTENT.questions ?? [],
+          matchingPairs: KIM_T2_K1_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T2_K1_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t2-k2',
+          unitId: 'kim-t2',
+          subjectId: 'kimya',
+          order: 2,
+          title: 'Dengeyi Etkileyen Faktörler (Le Chatelier İlkesi)',
+          keyConcepts: [
+            'Le Chatelier ilkesi',
+            'derişim etkisi',
+            'hacim-basınç etkisi',
+            'sıcaklık etkisi',
+            'katalizörün dengeye etkisi',
+            'Haber-Bosch süreci',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Sanayide gübre üretimi için amonyak sentezlenirken (Haber-Bosch) mühendisler verimi artırmak için basınç ve sıcaklığı nasıl ayarlar?',
+            skillFocus:
+              "Dengeye dış etki yapıldığında sistemin tepkisini ve Kc'nin yalnızca sıcaklıkla değiştiğini grafiklerle açıklama.",
+          },
+          estimatedMinutes: 35,
+          quizCount: KIM_T2_K2_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-le-chatelier',
+            title: 'Le Chatelier Dinamik Denge Reaktörü',
+            engine: 'canvas',
+            controls: [
+              'Madde ekle/çek',
+              'Piston hacmini değiştir',
+              'Isıt/Soğut',
+              'Katalizör ekle',
+            ],
+            visuals:
+              'Etki anında derişim-zaman grafiğindeki ani kırılmalar, dengenin kayma yönü ve Kc değişim alarmı.',
+          },
+          blocks: KIM_T2_K2_CONTENT.blocks,
+          questions: KIM_T2_K2_CONTENT.questions ?? [],
+          matchingPairs: KIM_T2_K2_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T2_K2_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t2-k3',
+          unitId: 'kim-t2',
+          subjectId: 'kimya',
+          order: 3,
+          title: 'Asit ve Baz Çözeltilerinde Denge: Teoriler, Otoiyonizasyon ve pH',
+          keyConcepts: [
+            'suyun otoiyonizasyonu (Ksu)',
+            'Arrhenius teorisi',
+            'Brønsted-Lowry teorisi',
+            'konjuge asit-baz çifti',
+            'kuvvetli/zayıf asit-baz',
+            'pH',
+            'pOH',
+            'Ka',
+            'Kb',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Amonyak (NH3) yapısında OH- grubu içermediği halde suda neden bazik özellik gösterir?',
+            skillFocus:
+              'Arrhenius ve Brønsted-Lowry teorilerini karşılaştırma, kuvvetli ve zayıf asit-bazlarda iyonlaşma yüzdesi ve pH hesaplama.',
+          },
+          estimatedMinutes: 35,
+          quizCount: KIM_T2_K3_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-asit-baz-ph',
+            title: 'Kuvvetli vs Zayıf Asit-Baz İyonlaşma ve pH Laboratuvarı',
+            engine: 'canvas',
+            controls: [
+              'Çözelti seçici (HCl, CH3COOH, NaOH, NH3)',
+              'Derişim (M)',
+              'Su ekle (Seyreltme)',
+            ],
+            visuals:
+              'Kuvvetli asitte %100 iyonlaşma ile zayıf asitte kısmi denge iyonlaşmasının molekül görünümü ve dijital pH metre.',
+          },
+          blocks: KIM_T2_K3_CONTENT.blocks,
+          questions: KIM_T2_K3_CONTENT.questions ?? [],
+          matchingPairs: KIM_T2_K3_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T2_K3_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t2-k4',
+          unitId: 'kim-t2',
+          subjectId: 'kimya',
+          order: 4,
+          title: 'Nötralleşme Tepkimeleri, Titrasyon ve Asidik-Bazik Ürün Seçimi',
+          keyConcepts: [
+            'nötralleşme',
+            'titrasyon',
+            'eşdeğerlik noktası',
+            'dönüm noktası',
+            'indikatör',
+            'büret',
+            'güvenli ürün seçimi',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Bir sirkenin veya atık suyun asitlik derişimini tam olarak nasıl ölçeriz? Ev temizliğinde asidik ve bazik ürünleri karıştırmak neden tehlikelidir?',
+            skillFocus:
+              'Kuvvetli asit-kuvvetli baz titrasyon eğrilerini oluşturup yorumlama ve günlük yaşam ürünlerinde güvenlik farkındalığı geliştirme.',
+          },
+          estimatedMinutes: 35,
+          quizCount: KIM_T2_K4_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-titrasyon',
+            title: 'Sanal Büret ve Asit-Baz Titrasyon Laboratuvarı',
+            engine: 'canvas',
+            controls: [
+              'Büret musluğu (Damla/Akış)',
+              'Analit derişimi',
+              'İndikatör seçici (Fenolftalein, Bromtimol Mavisi)',
+            ],
+            visuals:
+              'Damla eklendikçe renk değiştiren erlenmayer ve eşdeğerlik noktasında dikleşen canlı pH-Hacim titrasyon eğrisi.',
+          },
+          blocks: KIM_T2_K4_CONTENT.blocks,
+          questions: KIM_T2_K4_CONTENT.questions ?? [],
+          matchingPairs: KIM_T2_K4_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T2_K4_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t2-k5',
+          unitId: 'kim-t2',
+          subjectId: 'kimya',
+          order: 5,
+          title: 'Çözünürlük Dengesi (Kçç), Sıcaklık ve Ortak İyon Etkisi',
+          keyConcepts: [
+            'az çözünen tuz',
+            'molar çözünürlük',
+            'çözünürlük çarpımı (Kçç)',
+            'çökelme şartı',
+            'ortak iyon etkisi',
+            'sıcaklık etkisi',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Pamukkale travertenleri, mağara sarkıtları ve böbrek taşları kimyasal olarak nasıl oluşur?',
+            skillFocus:
+              'Suda az çözünen tuzlarda Kçç hesaplama, sıcaklık ve ortak iyonun çözünürlüğe etkisini verilerle kanıtlama.',
+          },
+          estimatedMinutes: 30,
+          quizCount: KIM_T2_K5_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-kcc-ortak-iyon',
+            title: 'Çözünme-Çökelme ve Ortak İyon Simülatörü',
+            engine: 'canvas',
+            controls: [
+              'Tuz seçici (AgCl, CaCO3, PbI2)',
+              'Ortak iyon ekle (NaCl vb.)',
+              'Sıcaklık',
+            ],
+            visuals:
+              'Dipteki katı kristal ile çözeltideki iyonlar arasındaki dinamik geçiş ve ortak iyonla çökelmenin artması.',
+          },
+          blocks: KIM_T2_K5_CONTENT.blocks,
+          questions: KIM_T2_K5_CONTENT.questions ?? [],
+          matchingPairs: KIM_T2_K5_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T2_K5_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+      ],
+    },
+    {
+      id: 'kim-t3',
+      subjectId: 'kimya',
+      order: 3,
+      title: '3. Tema: Sürdürülebilirlik',
+      officialName: '3. Tema: Sürdürülebilirlik',
+      hours: 20,
+      outcomesRange: 'KİM.11.3.1 - KİM.11.3.3',
+      unitExamQuestionCount: KIM_T3_UNIT_EXAM_QUESTIONS.length,
+      parollaWordCount: KIM_T3_PAROLLA_ITEMS.length,
+      unitExamQuestions: KIM_T3_UNIT_EXAM_QUESTIONS,
+      parollaItems: KIM_T3_PAROLLA_ITEMS,
+      matchingPairs: KIM_T3_MATCHING_PAIRS,
+      trueFalseCards: KIM_T3_TRUE_FALSE_CARDS,
+      topics: [
+        {
+          id: 'kim-t3-k1',
+          unitId: 'kim-t3',
+          subjectId: 'kimya',
+          order: 1,
+          title: 'Evsel Atıklardan Fermantasyonla Yeşil Hidrojen Enerjisi',
+          keyConcepts: [
+            'yeşil hidrojen',
+            'fermantasyon',
+            'biyokütle',
+            'evsel organik atık',
+            'karbon ayak izi',
+            'temiz enerji',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Mutfaktan çıkan organik çöpleri hem çevre kirliliğini azaltacak hem de sıfır emisyonlu yakıta dönüştürecek bir sistem nasıl çalışır?',
+            skillFocus:
+              'Fermantasyon yoluyla yeşil hidrojen üretim süreçlerini ve sürdürülebilir enerji dönüşümündeki önemini sorgulama.',
+          },
+          estimatedMinutes: 25,
+          quizCount: KIM_T3_K1_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-yesil-hidrojen',
+            title: 'Biyoreaktör Yeşil Hidrojen Üretim Simülatörü',
+            engine: 'svg',
+            controls: [
+              'Organik atık türü',
+              'Sıcaklık ve pH ayarı',
+              'Oksijensiz ortam kilidi',
+            ],
+            visuals:
+              'Fermantasyon reaktöründe toplanan H2 gazı miktarı ve fosil yakıta göre azaltılan CO2 karşılaştırması.',
+          },
+          blocks: KIM_T3_K1_CONTENT.blocks,
+          questions: KIM_T3_K1_CONTENT.questions ?? [],
+          matchingPairs: KIM_T3_K1_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T3_K1_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t3-k2',
+          unitId: 'kim-t3',
+          subjectId: 'kimya',
+          order: 2,
+          title: 'Nanoteknolojik Ürünlerin Faydaları ve Olası Zararları',
+          keyConcepts: [
+            'nanometre',
+            'nanoteknoloji',
+            'yüzey alanı/hacim oranı',
+            'nanopartikül',
+            'akıllı malzeme',
+            'nanotoksisite',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Kir tutmayan kumaşlar ve hedefe yönelik kanser ilaçları nasıl geliştiriliyor; peki nano boyuttaki maddelerin vücuda görünmez riskleri var mı?',
+            skillFocus:
+              'Nanoteknolojik ürünlerin tıp, tekstil ve enerjideki faydalarını olası sağlık/çevre riskleriyle eleştirel biçimde tartma.',
+          },
+          estimatedMinutes: 25,
+          quizCount: KIM_T3_K2_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-nano-olcek',
+            title: 'Nano Ölçek Yüzey Alanı/Hacim Karşılaştırıcısı',
+            engine: 'svg',
+            controls: [
+              'Bölme sayısı (1 küpten 1000 nanoküpe)',
+              'Ölçek yakınlaştırıcı (Metre -> Nanometre)',
+            ],
+            visuals:
+              'Toplam hacim sabit kalırken küp nano parçalara bölündükçe toplam yüzey alanının ve tepkime etkinliğinin dramatik artışı.',
+          },
+          blocks: KIM_T3_K2_CONTENT.blocks,
+          questions: KIM_T3_K2_CONTENT.questions ?? [],
+          matchingPairs: KIM_T3_K2_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T3_K2_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+        {
+          id: 'kim-t3-k3',
+          unitId: 'kim-t3',
+          subjectId: 'kimya',
+          order: 3,
+          title: 'Mikroplastik ve Nanoplastiklerin Çevre ve Sağlık Etkileri',
+          keyConcepts: [
+            'mikroplastik',
+            'nanoplastik',
+            'birincil/ikincil mikroplastik',
+            'besin zinciri',
+            'biyobirikim',
+            'sürdürülebilir alternatifler',
+          ],
+          maarifApproach: {
+            bridgeQuestion:
+              'Denize atılan tek bir plastik şişe yıllar sonra soframızdaki tuzun veya balığın içine nasıl ulaşır?',
+            skillFocus:
+              'Mikro ve nanoplastiklerin ekosistemlerdeki dağılımını, canlı sağlığına etkilerini inceleme ve çözüm önerileri geliştirme.',
+          },
+          estimatedMinutes: 25,
+          quizCount: KIM_T3_K3_CONTENT.questions?.length ?? 3,
+          simulation: {
+            id: 'sim-kim-mikroplastik-dongu',
+            title: 'Mikroplastik Parçalanma ve Besin Zinciri Biyobirikim Haritası',
+            engine: 'svg',
+            controls: [
+              'UV ışık ve dalga aşındırma zamanı (Yıl)',
+              'Plastik azaltım senaryosu',
+            ],
+            visuals:
+              'Makroplastiğin mikro/nanoplastiğe dönüşümü ve plankton -> küçük balık -> büyük balık -> insan zincirindeki birikim yoğunluğu.',
+          },
+          blocks: KIM_T3_K3_CONTENT.blocks,
+          questions: KIM_T3_K3_CONTENT.questions ?? [],
+          matchingPairs: KIM_T3_K3_CONTENT.matchingPairs,
+          trueFalseCards: KIM_T3_K3_CONTENT.trueFalseCards,
+          isContentReady: true,
+        },
+      ],
+    },
+  ],
+};

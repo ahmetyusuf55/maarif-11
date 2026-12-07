@@ -1,0 +1,130 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { hasTopicContentLoader, loadTopicData } from '../curriculum-index';
+import { BIYOLOJI_SUBJECT } from './biyoloji.data';
+import {
+  BIYO_T1_MATCHING_PAIRS,
+  BIYO_T1_PAROLLA_ITEMS,
+  BIYO_T1_TOPICS_BY_ID,
+  BIYO_T1_TRUE_FALSE_CARDS,
+  BIYO_T1_UNIT_EXAM_QUESTIONS,
+} from './tema-1-tepki.data';
+
+const BIYO_T1_TOPIC_IDS = [
+  'biyo-t1-k1',
+  'biyo-t1-k2',
+  'biyo-t1-k3',
+  'biyo-t1-k4',
+  'biyo-t1-k5',
+] as const;
+
+test('all 5 Biyoloji 1. Tema topics are registered and dynamically loaded via loadTopicData', async () => {
+  for (const topicId of BIYO_T1_TOPIC_IDS) {
+    assert.equal(hasTopicContentLoader(topicId), true, `${topicId} loader kayıtlı olmalı`);
+    const result = await loadTopicData(topicId);
+    assert.equal(result.status, 'ready', `${topicId} ready durumunda dönmeli`);
+    if (result.status === 'ready') {
+      assert.equal(result.data.id, topicId);
+      assert.ok(result.data.blocks.length >= 6, `${topicId} zengin içerik bloklarına sahip olmalı`);
+      assert.ok(
+        (result.data.questions?.length ?? 0) >= 8,
+        `${topicId} en az 8 konu sorusu içermeli`,
+      );
+      assert.ok(
+        (result.data.matchingPairs?.length ?? 0) >= 6,
+        `${topicId} eşleştirme çiftleri içermeli`,
+      );
+      assert.ok(
+        (result.data.trueFalseCards?.length ?? 0) >= 6,
+        `${topicId} doğru/yanlış kartları içermeli`,
+      );
+    }
+  }
+});
+
+test('every Biyoloji 1. Tema topic includes misconception warning, daily-life info, table, and XSS-safe SVG visual', () => {
+  for (const topicId of BIYO_T1_TOPIC_IDS) {
+    const content = BIYO_T1_TOPICS_BY_ID[topicId];
+    assert.ok(content, `${topicId} içeriği bulunmalı`);
+
+    const hasWarning = content.blocks.some(
+      (b) => b.type === 'note' && b.variant === 'warning' && b.title.includes('Kavram Yanılgısı'),
+    );
+    const hasDailyLife = content.blocks.some(
+      (b) => b.type === 'note' && b.variant === 'info' && b.title.includes('Günlük Hayat'),
+    );
+    const hasTable = content.blocks.some((b) => b.type === 'table' && b.rows.length >= 3);
+    const visualBlock = content.blocks.find((b) => b.type === 'visual');
+
+    assert.equal(hasWarning, true, `${topicId} Kavram Yanılgısı Uyarısı içermeli`);
+    assert.equal(hasDailyLife, true, `${topicId} Günlük Hayat Bağlantısı içermeli`);
+    assert.equal(hasTable, true, `${topicId} karşılaştırma tablosu içermeli`);
+    assert.ok(visualBlock && visualBlock.type === 'visual', `${topicId} görsel bloğu içermeli`);
+    assert.ok(
+      visualBlock.svgMarkup?.includes('<svg') && visualBlock.svgMarkup.includes('viewBox='),
+      `${topicId} geçerli inline SVG diyagramı içermeli`,
+    );
+    assert.equal(
+      /<script|on\w+=/i.test(visualBlock.svgMarkup ?? ''),
+      false,
+      `${topicId} SVG içeriği XSS-güvenli olmalı`,
+    );
+  }
+});
+
+test('all topic quizzes and unit exam questions satisfy structural integrity and difficulty balance', () => {
+  for (const topicId of BIYO_T1_TOPIC_IDS) {
+    const questions = BIYO_T1_TOPICS_BY_ID[topicId].questions ?? [];
+    assert.ok(questions.length >= 8, `${topicId} en az 8 soruya sahip olmalı`);
+
+    const difficulties = new Set(questions.map((q) => q.difficulty));
+    assert.equal(difficulties.has('temel'), true, `${topicId} temel soru içermeli`);
+    assert.equal(difficulties.has('orta'), true, `${topicId} orta soru içermeli`);
+    assert.equal(difficulties.has('ileri'), true, `${topicId} ileri soru içermeli`);
+
+    for (const q of questions) {
+      assert.equal(q.options.length, 5);
+      assert.equal(new Set(q.options).size, 5, `${q.id} şıkları benzersiz olmalı`);
+      assert.ok(q.correctIndex >= 0 && q.correctIndex <= 4);
+      assert.ok(q.solutionSteps.length >= 2, `${q.id} adım adım çözüm içermeli`);
+      if (q.svgVisual) {
+        assert.ok(q.svgVisual.includes('<svg') && !/<script|on\w+=/i.test(q.svgVisual));
+      }
+    }
+  }
+
+  assert.ok(BIYO_T1_UNIT_EXAM_QUESTIONS.length >= 15, 'Ünite değerlendirmesi en az 15 soru olmalı');
+  const coveredTopics = new Set(BIYO_T1_UNIT_EXAM_QUESTIONS.map((q) => q.topicId));
+  assert.equal(coveredTopics.size, 5, 'Ünite sınavı 1. Temanın tüm 5 konusunu kapsamalı');
+
+  for (const q of BIYO_T1_UNIT_EXAM_QUESTIONS) {
+    assert.equal(q.options.length, 5);
+    assert.equal(new Set(q.options).size, 5);
+    assert.ok(q.solutionSteps.length >= 2);
+  }
+});
+
+test('Parolla, matching pairs, and biology subject wiring meet all unit criteria without altering Tema 2', () => {
+  assert.ok(
+    BIYO_T1_PAROLLA_ITEMS.length >= 18 && BIYO_T1_PAROLLA_ITEMS.length <= 24,
+    'Parolla veri seti 18-24 harf aralığında olmalı',
+  );
+  const letters = new Set(BIYO_T1_PAROLLA_ITEMS.map((item) => item.letter));
+  assert.equal(letters.size, BIYO_T1_PAROLLA_ITEMS.length, 'Parolla harfleri benzersiz olmalı');
+  assert.equal(letters.has('Ğ'), false, 'Parolla setinde Ğ bulunmamalı');
+  for (const item of BIYO_T1_PAROLLA_ITEMS) {
+    assert.ok(item.acceptedAnswers.length >= 1);
+    assert.ok(item.prompt.length > 15);
+    assert.ok(item.explanation.length > 15);
+  }
+
+  assert.ok(BIYO_T1_MATCHING_PAIRS.length >= 12, 'En az 12 eşleştirme çifti olmalı');
+  assert.ok(BIYO_T1_TRUE_FALSE_CARDS.length >= 10, 'Ünite D/Y kartları bulunmalı');
+
+  const tema1 = BIYOLOJI_SUBJECT.units.find((u) => u.id === 'biyo-t1');
+  assert.ok(tema1);
+  assert.equal(tema1.unitExamQuestions.length, BIYO_T1_UNIT_EXAM_QUESTIONS.length);
+  assert.equal(tema1.parollaItems.length, BIYO_T1_PAROLLA_ITEMS.length);
+  assert.equal(tema1.matchingPairs.length, BIYO_T1_MATCHING_PAIRS.length);
+  assert.equal(tema1.topics.every((t) => t.isContentReady), true);
+});
