@@ -6,6 +6,16 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  MAT_T5_EK_MATCHING_PAIRS,
+  MAT_T5_EK_PAROLLA_ITEMS,
+  MAT_T5_EK_UNIT_EXAM_QUESTIONS,
+  MAT_T5_K1_EK_BLOCKS,
+  MAT_T5_K1_EK_QUESTIONS,
+  MAT_T5_K2_EK_BLOCKS,
+  MAT_T5_K2_EK_QUESTIONS,
+} from './tema-5-bileske-dort-islem.ek.data';
+
 export const MAT_T5_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'mat-t5-m1',
@@ -37,6 +47,7 @@ export const MAT_T5_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Tek Fonksiyon',
     definition: 'Her x için f(-x) = -f(x) koşulunu sağlayan ve grafiği orijine göre simetrik fonksiyon.',
   },
+  ...MAT_T5_EK_MATCHING_PAIRS,
 ];
 
 export const MAT_T5_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -138,6 +149,7 @@ export const MAT_T5_K1_CONTENT: TopicContentData = {
       title: 'İki Aşamalı Fonksiyon Bileşke Makinesi (f∘g vs g∘f)',
       intro: 'f ve g sıralamasını değiştirerek çıktı değerinin ve grafiğin nasıl farklılaştığını gözlemleyin.',
     },
+    ...MAT_T5_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -188,6 +200,7 @@ export const MAT_T5_K1_CONTENT: TopicContentData = {
         '$f$ çift olduğundan $f(-g(x)) = f(g(x)) = h(x)$; yani $h$ daima çift fonksiyondur. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...MAT_T5_K1_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T5_MATCHING_PAIRS,
   trueFalseCards: MAT_T5_TRUE_FALSE_CARDS,
@@ -253,6 +266,7 @@ export const MAT_T5_K2_CONTENT: TopicContentData = {
       title: 'Grafiksel Fonksiyon Birleştirici (f ± g, f·g, f/g)',
       intro: 'Dört işlem seçicisiyle her x noktasında fonksiyon grafiklerinin nasıl birleştiğini inceleyin.',
     },
+    ...MAT_T5_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -305,6 +319,7 @@ export const MAT_T5_K2_CONTENT: TopicContentData = {
         'Tanım kümesi $[-2, +\\infty) \\setminus \\{3\\}$ olur. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...MAT_T5_K2_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T5_MATCHING_PAIRS,
   trueFalseCards: MAT_T5_TRUE_FALSE_CARDS,
@@ -401,6 +416,7 @@ export const MAT_T5_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       '$(f/g)(0) = 5/2 = 2{,}5$ ve $(f/g)(2) = 8/4 = 2$; görüntü kümesi $\\{2, 2{,}5\\}$. Doğru cevap B şıkkıdır.',
     ],
   },
+  ...MAT_T5_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const MAT_T5_PAROLLA_ITEMS: ParollaItem[] = [
@@ -474,4 +490,5 @@ export const MAT_T5_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['uç değer', 'uc deger', 'uç değerler', 'ekstremum'],
     explanation: 'Bileşke ve dört işlem fonksiyonların uç değerlerini değiştirebilir.',
   },
+  ...MAT_T5_EK_PAROLLA_ITEMS,
 ];

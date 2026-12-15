@@ -6,6 +6,24 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  FIZ_U1_EK_MATCHING_PAIRS,
+  FIZ_U1_EK_PAROLLA_ITEMS,
+  FIZ_U1_EK_UNIT_EXAM_QUESTIONS,
+  FIZ_U1_K1_EK_BLOCKS,
+  FIZ_U1_K1_EK_QUESTIONS,
+  FIZ_U1_K2_EK_BLOCKS,
+  FIZ_U1_K2_EK_QUESTIONS,
+  FIZ_U1_K3_EK_BLOCKS,
+  FIZ_U1_K3_EK_QUESTIONS,
+  FIZ_U1_K4_EK_BLOCKS,
+  FIZ_U1_K4_EK_QUESTIONS,
+  FIZ_U1_K5_EK_BLOCKS,
+  FIZ_U1_K5_EK_QUESTIONS,
+  FIZ_U1_K6_EK_BLOCKS,
+  FIZ_U1_K6_EK_QUESTIONS,
+} from './unite-1-kuvvet-hareket.ek.data';
+
 export const FIZ_U1_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'fiz-u1-m1',
@@ -37,6 +55,7 @@ export const FIZ_U1_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Merkezcil İvme',
     definition: 'Çembersel yörüngede hızın yön değişiminden kaynaklanan ve daima yörünge merkezine yönelen ivme.',
   },
+  ...FIZ_U1_EK_MATCHING_PAIRS,
 ];
 
 export const FIZ_U1_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -138,6 +157,7 @@ export const FIZ_U1_K1_CONTENT: TopicContentData = {
       title: 'Vakum Odası Serbest Düşme ve Grafik Laboratuvarı',
       intro: 'Dünya, Ay ve Mars ortamlarında serbest düşme grafiklerini kıyaslayın.',
     },
+    ...FIZ_U1_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -182,6 +202,7 @@ export const FIZ_U1_K1_CONTENT: TopicContentData = {
         '$\\frac{v_1}{v_2} = \\sqrt{\\frac{h}{4h}} = \\frac{1}{2}$. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...FIZ_U1_K1_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U1_MATCHING_PAIRS,
   trueFalseCards: FIZ_U1_TRUE_FALSE_CARDS,
@@ -247,6 +268,7 @@ export const FIZ_U1_K2_CONTENT: TopicContentData = {
       title: 'İki Boyutta Hareket Bileşen Poligonu',
       intro: 'Atış açısı ve ilk hızı değiştirerek Vx ve Vy vektörlerinin değişimini izleyin.',
     },
+    ...FIZ_U1_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -297,6 +319,7 @@ export const FIZ_U1_K2_CONTENT: TopicContentData = {
         'Birbirini $90^\\circ$’ye tamamlayan açılar eşit menzil verir; $30^\\circ$’nin tümleri $60^\\circ$’dir. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...FIZ_U1_K2_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U1_MATCHING_PAIRS,
   trueFalseCards: FIZ_U1_TRUE_FALSE_CARDS,
@@ -361,6 +384,7 @@ export const FIZ_U1_K3_CONTENT: TopicContentData = {
       title: 'Serbest Cisim Diyagramı ve Newton Dinamik Tezgahı',
       intro: 'Kütle ve eğik düzlem açısını değiştirerek kuvvet vektörlerinin ivmeye etkisini görün.',
     },
+    ...FIZ_U1_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -411,6 +435,7 @@ export const FIZ_U1_K3_CONTENT: TopicContentData = {
         '$m_1$ yukarı ivmelendiğinden $T - 30 = 3 \\cdot 4 \\implies T = 42\\text{ N}$. Doğru cevap C şıkkıdır.',
       ],
     },
+    ...FIZ_U1_K3_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U1_MATCHING_PAIRS,
   trueFalseCards: FIZ_U1_TRUE_FALSE_CARDS,
@@ -476,6 +501,7 @@ export const FIZ_U1_K4_CONTENT: TopicContentData = {
       title: 'Statik-Kinetik Sürtünme Kuvveti Grafiği Labı',
       intro: 'İtme kuvvetini artırarak statik tepenin kırılma anını grafik üzerinde gözlemleyin.',
     },
+    ...FIZ_U1_K4_EK_BLOCKS,
   ],
   questions: [
     {
@@ -520,6 +546,7 @@ export const FIZ_U1_K4_CONTENT: TopicContentData = {
         '$0{,}4 F \\ge 20 \\implies F \\ge 50\\text{ N}$. Doğru cevap D şıkkıdır.',
       ],
     },
+    ...FIZ_U1_K4_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U1_MATCHING_PAIRS,
   trueFalseCards: FIZ_U1_TRUE_FALSE_CARDS,
@@ -585,6 +612,7 @@ export const FIZ_U1_K5_CONTENT: TopicContentData = {
       title: 'Paraşütçü Limit Hız Simülatörü',
       intro: 'Paraşütü açıp kapatarak hız-zaman grafiğinin yataylaşmasını ve kuvvet dengesini inceleyin.',
     },
+    ...FIZ_U1_K5_EK_BLOCKS,
   ],
   questions: [
     {
@@ -641,6 +669,7 @@ export const FIZ_U1_K5_CONTENT: TopicContentData = {
         'Doğru cevap B şıkkıdır.',
       ],
     },
+    ...FIZ_U1_K5_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U1_MATCHING_PAIRS,
   trueFalseCards: FIZ_U1_TRUE_FALSE_CARDS,
@@ -705,6 +734,7 @@ export const FIZ_U1_K6_CONTENT: TopicContentData = {
       title: 'Düzgün Çembersel Hareket ve Viraj Laboratuvarı',
       intro: 'Yarıçapı ve açısal hızı değiştirin, ipi keserek cismin teğet doğrultuda fırlayışını izleyin.',
     },
+    ...FIZ_U1_K6_EK_BLOCKS,
   ],
   questions: [
     {
@@ -749,6 +779,7 @@ export const FIZ_U1_K6_CONTENT: TopicContentData = {
         'Doğru cevap D şıkkıdır.',
       ],
     },
+    ...FIZ_U1_K6_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U1_MATCHING_PAIRS,
   trueFalseCards: FIZ_U1_TRUE_FALSE_CARDS,
@@ -845,6 +876,7 @@ export const FIZ_U1_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       '$\\frac{a_X}{a_Y} = \\frac{\\omega^2 r}{\\omega^2 (3r)} = \\frac{1}{3}$. Doğru cevap B şıkkıdır.',
     ],
   },
+  ...FIZ_U1_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const FIZ_U1_PAROLLA_ITEMS: ParollaItem[] = [
@@ -918,4 +950,5 @@ export const FIZ_U1_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['serbest düşme', 'serbest dusme'],
     explanation: 'Serbest düşmede cisim her saniye hızını g kadar artırır.',
   },
+  ...FIZ_U1_EK_PAROLLA_ITEMS,
 ];

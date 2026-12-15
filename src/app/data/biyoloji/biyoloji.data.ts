@@ -88,7 +88,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Tek hücrelilerden bitkilere tepki örüntülerini bulma, bitkisel hormonların etkilerini ve yönelme (tropizma) ile irkilme (nasti) farkını deneyle analiz etme.',
           },
           estimatedMinutes: 35,
-          quizCount: 10,
+          quizCount: BIYO_T1_K1_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-bitki-tropizma',
             title: 'Oksin ve Fototropizma (Koleoptil) Deney Laboratuvarı',
@@ -136,7 +136,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Duyu reseptörlerini ve organlarını sınıflandırma, uyaranın elektrokimyasal impulsa dönüşümünü ve sinaptik iletimi çözümleme.',
           },
           estimatedMinutes: 35,
-          quizCount: 10,
+          quizCount: BIYO_T1_K2_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-noron-duyu',
             title: 'Aksiyon Potansiyeli, Sinaps ve Göz Uyumu Stüdyosu',
@@ -180,7 +180,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Omurgasızlardan omurgalılara sinir sistemi evrimsel/yapısal farklılıklarını analojiyle inceleme, insan sinir sistemini ve refleks yayını çözümleme.',
           },
           estimatedMinutes: 35,
-          quizCount: 10,
+          quizCount: BIYO_T1_K3_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-refleks-yayi',
             title: 'İnteraktif Beyin Haritası ve Refleks Yayı Animasyonu',
@@ -227,7 +227,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Kemik-eklem-kas eş güdümünü eleştirel değerlendirme ve Huxley kayan iplikler kasılma mekanizmasını bilimsel modelle açıklama.',
           },
           estimatedMinutes: 30,
-          quizCount: 10,
+          quizCount: BIYO_T1_K4_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-sarkomer-eklem',
             title: 'Sarkomer Kasılma ve Antagonist Kas Modeli',
@@ -275,7 +275,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Savunma hatlarını ve bağışıklık çeşitlerini sınıflandırma, aşı-serum farkını yorumlama ve alerji mekanizmasını (histamin tepkisi) açıklama.',
           },
           estimatedMinutes: 30,
-          quizCount: 10,
+          quizCount: BIYO_T1_K5_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-bagisiklik-alerji',
             title: 'Antikor Hafıza Eğrisi ve Alerji Tepki Simülatörü',
@@ -336,7 +336,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Farklı canlılardaki homeostatik yapıları inceleme, pozitif ve negatif geri bildirim mekanizmalarını benzerlik ve farklılıklarıyla karşılaştırma.',
           },
           estimatedMinutes: 30,
-          quizCount: 8,
+          quizCount: BIYO_T2_K1_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-termostat-feedback',
             title: 'Negatif ve Pozitif Geri Bildirim (Feedback) Döngüsü',
@@ -382,7 +382,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Hipotalamus-hipofiz ekseni, otonom sinirler ve hormonların kan şekeri, kalsiyum, metabolizma ve stres dengesindeki rolünü çözümleme.',
           },
           estimatedMinutes: 35,
-          quizCount: 10,
+          quizCount: BIYO_T2_K2_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-endokrin-denge',
             title: 'Kan Şekeri ve Tiroid Hormon Geri Bildirim Labı',
@@ -425,7 +425,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Dolaşım sistemi-homeostazi ilişkisini modelleme; kan basıncı, madde alışverişi (Starling) ve ısı dağıtımı dengesini analiz etme.',
           },
           estimatedMinutes: 35,
-          quizCount: 10,
+          quizCount: BIYO_T2_K3_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-dolasim-starling',
             title: 'Kalp Atımı, Kan Basıncı ve Starling Kılcal Damar Labı',
@@ -467,7 +467,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               "Kandaki CO2 artışının pH'ı düşürerek solunum merkezini uyarmasını ve gaz taşınımının iç dengeye katkısını verilerle kanıtlama.",
           },
           estimatedMinutes: 30,
-          quizCount: 10,
+          quizCount: BIYO_T2_K4_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-solunum-ph',
             title: 'Solunum Hızı, CO2 ve Kan pH Dengesi Simülatörü',
@@ -511,7 +511,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Nefronun yapı ve görevlerini tanımlama; su, tuz, pH ve azotlu atık dengesinin süzülme-geri emilim-salgılama süreçleriyle nasıl korunduğunu değerlendirme.',
           },
           estimatedMinutes: 30,
-          quizCount: 10,
+          quizCount: BIYO_T2_K5_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-nefron-denge',
             title: 'İnteraktif Nefron Su ve Elektrolit Dengesi Haritası',
@@ -553,7 +553,7 @@ export const BIYOLOJI_SUBJECT: Subject = {
               'Sistemler arası koordinasyonu eleştirel analiz etme ve homeostazi bozulduğunda ortaya çıkan sağlık sorunlarına (diyabet, hipertansiyon vb.) yönelik hipotez geliştirme.',
           },
           estimatedMinutes: 30,
-          quizCount: 10,
+          quizCount: BIYO_T2_K6_CONTENT.questions?.length ?? 12,
           simulation: {
             id: 'sim-biyo-sistem-orkestrasi',
             title: 'Tüm Vücut Homeostazi Orkestrası ve Vaka Laboratuvarı',

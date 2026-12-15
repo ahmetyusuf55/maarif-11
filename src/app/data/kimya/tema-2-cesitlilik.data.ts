@@ -6,6 +6,22 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  KIM_T2_EK_MATCHING_PAIRS,
+  KIM_T2_EK_PAROLLA_ITEMS,
+  KIM_T2_EK_UNIT_EXAM_QUESTIONS,
+  KIM_T2_K1_EK_BLOCKS,
+  KIM_T2_K1_EK_QUESTIONS,
+  KIM_T2_K2_EK_BLOCKS,
+  KIM_T2_K2_EK_QUESTIONS,
+  KIM_T2_K3_EK_BLOCKS,
+  KIM_T2_K3_EK_QUESTIONS,
+  KIM_T2_K4_EK_BLOCKS,
+  KIM_T2_K4_EK_QUESTIONS,
+  KIM_T2_K5_EK_BLOCKS,
+  KIM_T2_K5_EK_QUESTIONS,
+} from './tema-2-cesitlilik.ek.data';
+
 export const KIM_T2_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'kim-t2-m1',
@@ -37,6 +53,7 @@ export const KIM_T2_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Ortak İyon Etkisi',
     definition: 'Az çözünen bir tuzun çözeltisine ortak iyon içeren başka bir madde eklendiğinde çözünürlüğün azalması.',
   },
+  ...KIM_T2_EK_MATCHING_PAIRS,
 ];
 
 export const KIM_T2_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -137,6 +154,7 @@ export const KIM_T2_K1_CONTENT: TopicContentData = {
       title: 'Dinamik Denge ve Qc / Kc Yön Bulucu',
       intro: 'Başlangıç derişimlerini değiştirerek Qc değerinin Kc’ye nasıl yaklaştığını ve hızların eşitlenmesini izleyin.',
     },
+    ...KIM_T2_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -193,6 +211,7 @@ export const KIM_T2_K1_CONTENT: TopicContentData = {
         'Bu süreçte $r_{\\text{ileri}} > r_{\\text{geri}}$ olur. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...KIM_T2_K1_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T2_MATCHING_PAIRS,
   trueFalseCards: KIM_T2_TRUE_FALSE_CARDS,
@@ -257,6 +276,7 @@ export const KIM_T2_K2_CONTENT: TopicContentData = {
       title: 'Le Chatelier Dinamik Denge Reaktörü',
       intro: 'Madde ekleyip çıkararak, piston hacmini değiştirerek ve ısıtıp soğutarak derişim-zaman grafiğindeki kırılmaları gözlemleyin.',
     },
+    ...KIM_T2_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -319,6 +339,7 @@ export const KIM_T2_K2_CONTENT: TopicContentData = {
         'Dolayısıyla "ileri hız azalır" ifadesi yanlıştır. Doğru cevap D şıkkıdır.',
       ],
     },
+    ...KIM_T2_K2_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T2_MATCHING_PAIRS,
   trueFalseCards: KIM_T2_TRUE_FALSE_CARDS,
@@ -383,6 +404,7 @@ export const KIM_T2_K3_CONTENT: TopicContentData = {
       title: 'Kuvvetli vs Zayıf Asit-Baz İyonlaşma ve pH Laboratuvarı',
       intro: 'HCl ile CH₃COOH çözeltilerinin aynı derişimde molekül düzeyindeki iyonlaşmasını ve pH değerlerini karşılaştırın.',
     },
+    ...KIM_T2_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -433,6 +455,7 @@ export const KIM_T2_K3_CONTENT: TopicContentData = {
         'Ancak hacim artışı daha baskın olduğundan $[\\text{H}^+]$ azalır, $\\text{pH}$ artar, $K_a$ sabit kalır. Doğru cevap C şıkkıdır.',
       ],
     },
+    ...KIM_T2_K3_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T2_MATCHING_PAIRS,
   trueFalseCards: KIM_T2_TRUE_FALSE_CARDS,
@@ -497,6 +520,7 @@ export const KIM_T2_K4_CONTENT: TopicContentData = {
       title: 'Sanal Büret ve Asit-Baz Titrasyon Laboratuvarı',
       intro: 'Büret musluğunu açıp indikatör rengindeki ani değişim ile pH-Hacim eğrisinin dikleştiği eşdeğerlik noktasını yakalayın.',
     },
+    ...KIM_T2_K4_EK_BLOCKS,
   ],
   questions: [
     {
@@ -547,6 +571,7 @@ export const KIM_T2_K4_CONTENT: TopicContentData = {
         'Doğru cevap B şıkkıdır.',
       ],
     },
+    ...KIM_T2_K4_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T2_MATCHING_PAIRS,
   trueFalseCards: KIM_T2_TRUE_FALSE_CARDS,
@@ -611,6 +636,7 @@ export const KIM_T2_K5_CONTENT: TopicContentData = {
       title: 'Çözünme-Çökelme ve Ortak İyon Simülatörü',
       intro: 'AgCl, CaCO₃ ve PbI₂ çözeltilerine ortak iyon ekleyerek dipteki çökelti miktarının artışını izleyin.',
     },
+    ...KIM_T2_K5_EK_BLOCKS,
   ],
   questions: [
     {
@@ -667,6 +693,7 @@ export const KIM_T2_K5_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...KIM_T2_K5_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T2_MATCHING_PAIRS,
   trueFalseCards: KIM_T2_TRUE_FALSE_CARDS,
@@ -780,6 +807,7 @@ export const KIM_T2_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Doğru cevap B şıkkıdır.',
     ],
   },
+  ...KIM_T2_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const KIM_T2_PAROLLA_ITEMS: ParollaItem[] = [
@@ -853,4 +881,5 @@ export const KIM_T2_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['titrasyon'],
     explanation: 'Titrasyon hacimsel analizde en sık kullanılan nicel yöntemdir.',
   },
+  ...KIM_T2_EK_PAROLLA_ITEMS,
 ];

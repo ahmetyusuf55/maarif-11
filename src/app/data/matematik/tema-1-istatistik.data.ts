@@ -6,6 +6,16 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  MAT_T1_EK_MATCHING_PAIRS,
+  MAT_T1_EK_PAROLLA_ITEMS,
+  MAT_T1_EK_UNIT_EXAM_QUESTIONS,
+  MAT_T1_K1_EK_BLOCKS,
+  MAT_T1_K1_EK_QUESTIONS,
+  MAT_T1_K2_EK_BLOCKS,
+  MAT_T1_K2_EK_QUESTIONS,
+} from './tema-1-istatistik.ek.data';
+
 export const MAT_T1_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'mat-t1-m1',
@@ -37,6 +47,7 @@ export const MAT_T1_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Örneklem Yanlılığı',
     definition: 'Seçilen örneklemin evreni adil temsil etmemesi sonucu çıkarımların gerçeği saptırması.',
   },
+  ...MAT_T1_EK_MATCHING_PAIRS,
 ];
 
 export const MAT_T1_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -138,6 +149,7 @@ export const MAT_T1_K1_CONTENT: TopicContentData = {
       title: 'Serpme Diyagramı ve Canlı Korelasyon (r) Laboratuvarı',
       intro: 'Noktaları sürükleyerek ve aykırı değer ekleyerek r katsayısının nasıl değiştiğini gözlemleyin.',
     },
+    ...MAT_T1_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -191,6 +203,7 @@ export const MAT_T1_K1_CONTENT: TopicContentData = {
         'Doğru cevap E şıkkıdır.',
       ],
     },
+    ...MAT_T1_K1_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T1_MATCHING_PAIRS,
   trueFalseCards: MAT_T1_TRUE_FALSE_CARDS,
@@ -265,6 +278,7 @@ export const MAT_T1_K2_CONTENT: TopicContentData = {
       title: 'Yanıltıcı Grafik ve Nedensellik Dedektifi',
       intro: 'Eksen başlangıç noktasını ve karıştırıcı değişkeni değiştirerek grafik algısını test edin.',
     },
+    ...MAT_T1_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -324,6 +338,7 @@ export const MAT_T1_K2_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...MAT_T1_K2_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T1_MATCHING_PAIRS,
   trueFalseCards: MAT_T1_TRUE_FALSE_CARDS,
@@ -439,6 +454,7 @@ export const MAT_T1_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Doğru cevap C şıkkıdır.',
     ],
   },
+  ...MAT_T1_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const MAT_T1_PAROLLA_ITEMS: ParollaItem[] = [
@@ -512,4 +528,5 @@ export const MAT_T1_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['yanlılık', 'yanlilik', 'örneklem yanlılığı'],
     explanation: 'Yanlı örneklem büyük olsa dahi güvenilir sonuç üretmez.',
   },
+  ...MAT_T1_EK_PAROLLA_ITEMS,
 ];

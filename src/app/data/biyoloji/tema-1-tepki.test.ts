@@ -27,8 +27,8 @@ test('all 5 Biyoloji 1. Tema topics are registered and dynamically loaded via lo
       assert.equal(result.data.id, topicId);
       assert.ok(result.data.blocks.length >= 6, `${topicId} zengin içerik bloklarına sahip olmalı`);
       assert.ok(
-        (result.data.questions?.length ?? 0) >= 8,
-        `${topicId} en az 8 konu sorusu içermeli`,
+        (result.data.questions?.length ?? 0) >= 12,
+        `${topicId} en az 12 konu sorusu içermeli`,
       );
       assert.ok(
         (result.data.matchingPairs?.length ?? 0) >= 6,
@@ -75,7 +75,7 @@ test('every Biyoloji 1. Tema topic includes misconception warning, daily-life in
 test('all topic quizzes and unit exam questions satisfy structural integrity and difficulty balance', () => {
   for (const topicId of BIYO_T1_TOPIC_IDS) {
     const questions = BIYO_T1_TOPICS_BY_ID[topicId].questions ?? [];
-    assert.ok(questions.length >= 8, `${topicId} en az 8 soruya sahip olmalı`);
+    assert.ok(questions.length >= 12, `${topicId} en az 12 soruya sahip olmalı`);
 
     const difficulties = new Set(questions.map((q) => q.difficulty));
     assert.equal(difficulties.has('temel'), true, `${topicId} temel soru içermeli`);
@@ -93,7 +93,7 @@ test('all topic quizzes and unit exam questions satisfy structural integrity and
     }
   }
 
-  assert.ok(BIYO_T1_UNIT_EXAM_QUESTIONS.length >= 15, 'Ünite değerlendirmesi en az 15 soru olmalı');
+  assert.ok(BIYO_T1_UNIT_EXAM_QUESTIONS.length >= 20, 'Ünite değerlendirmesi en az 20 soru olmalı');
   const coveredTopics = new Set(BIYO_T1_UNIT_EXAM_QUESTIONS.map((q) => q.topicId));
   assert.equal(coveredTopics.size, 5, 'Ünite sınavı 1. Temanın tüm 5 konusunu kapsamalı');
 

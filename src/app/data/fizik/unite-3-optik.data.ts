@@ -6,6 +6,20 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  FIZ_U3_EK_MATCHING_PAIRS,
+  FIZ_U3_EK_PAROLLA_ITEMS,
+  FIZ_U3_EK_UNIT_EXAM_QUESTIONS,
+  FIZ_U3_K1_EK_BLOCKS,
+  FIZ_U3_K1_EK_QUESTIONS,
+  FIZ_U3_K2_EK_BLOCKS,
+  FIZ_U3_K2_EK_QUESTIONS,
+  FIZ_U3_K3_EK_BLOCKS,
+  FIZ_U3_K3_EK_QUESTIONS,
+  FIZ_U3_K4_EK_BLOCKS,
+  FIZ_U3_K4_EK_QUESTIONS,
+} from './unite-3-optik.ek.data';
+
 export const FIZ_U3_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'fiz-u3-m1',
@@ -37,6 +51,7 @@ export const FIZ_U3_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Yakınsak (İnce Kenarlı) Mercek',
     definition: 'Asal eksene paralel gelen ışık ışınlarını odak noktasında toplayan mercek türü.',
   },
+  ...FIZ_U3_EK_MATCHING_PAIRS,
 ];
 
 export const FIZ_U3_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -138,6 +153,7 @@ export const FIZ_U3_K1_CONTENT: TopicContentData = {
       title: 'Lüksmetre ve Aydınlanma Şiddeti Stüdyosu',
       intro: 'Işık şiddeti, mesafe ve yüzey açısını değiştirerek canlı lüksmetre okumasını inceleyin.',
     },
+    ...FIZ_U3_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -182,6 +198,7 @@ export const FIZ_U3_K1_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...FIZ_U3_K1_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U3_MATCHING_PAIRS,
   trueFalseCards: FIZ_U3_TRUE_FALSE_CARDS,
@@ -245,6 +262,7 @@ export const FIZ_U3_K2_CONTENT: TopicContentData = {
       title: 'Düzlem ve Küresel Ayna Işın İzleme Masası',
       intro: 'Cismi çukur ve tümsek ayna önünde sürükleyerek gerçek ve sanal görüntü geçişlerini gözlemleyin.',
     },
+    ...FIZ_U3_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -301,6 +319,7 @@ export const FIZ_U3_K2_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...FIZ_U3_K2_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U3_MATCHING_PAIRS,
   trueFalseCards: FIZ_U3_TRUE_FALSE_CARDS,
@@ -365,6 +384,7 @@ export const FIZ_U3_K3_CONTENT: TopicContentData = {
       title: 'Snell Kırılma ve Fiber Optik Tam Yansıma Labı',
       intro: 'Ortam indislerini ve gelme açısını değiştirerek sınır açısını ve fiber kablo iletimini test edin.',
     },
+    ...FIZ_U3_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -415,6 +435,7 @@ export const FIZ_U3_K3_CONTENT: TopicContentData = {
         'Doğru cevap B şıkkıdır.',
       ],
     },
+    ...FIZ_U3_K3_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U3_MATCHING_PAIRS,
   trueFalseCards: FIZ_U3_TRUE_FALSE_CARDS,
@@ -479,6 +500,7 @@ export const FIZ_U3_K4_CONTENT: TopicContentData = {
       title: 'Prizma Spektrumu ve Mercek Optik Tezgahı',
       intro: 'Prizma, yakınsak ve ıraksak mercek modlarını seçerek ışın kırılmasını gözlemleyin.',
     },
+    ...FIZ_U3_K4_EK_BLOCKS,
   ],
   questions: [
     {
@@ -541,6 +563,7 @@ export const FIZ_U3_K4_CONTENT: TopicContentData = {
         'Doğru cevap B şıkkıdır.',
       ],
     },
+    ...FIZ_U3_K4_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U3_MATCHING_PAIRS,
   trueFalseCards: FIZ_U3_TRUE_FALSE_CARDS,
@@ -655,6 +678,7 @@ export const FIZ_U3_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Doğru cevap C şıkkıdır.',
     ],
   },
+  ...FIZ_U3_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const FIZ_U3_PAROLLA_ITEMS: ParollaItem[] = [
@@ -728,4 +752,5 @@ export const FIZ_U3_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['tümsek ayna', 'tumsek ayna'],
     explanation: 'Araç yan aynalarında ve kavşak güvenlik aynalarında kullanılır.',
   },
+  ...FIZ_U3_EK_PAROLLA_ITEMS,
 ];

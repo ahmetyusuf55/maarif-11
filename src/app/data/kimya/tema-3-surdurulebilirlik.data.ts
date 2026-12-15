@@ -6,6 +6,18 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  KIM_T3_EK_MATCHING_PAIRS,
+  KIM_T3_EK_PAROLLA_ITEMS,
+  KIM_T3_EK_UNIT_EXAM_QUESTIONS,
+  KIM_T3_K1_EK_BLOCKS,
+  KIM_T3_K1_EK_QUESTIONS,
+  KIM_T3_K2_EK_BLOCKS,
+  KIM_T3_K2_EK_QUESTIONS,
+  KIM_T3_K3_EK_BLOCKS,
+  KIM_T3_K3_EK_QUESTIONS,
+} from './tema-3-surdurulebilirlik.ek.data';
+
 export const KIM_T3_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'kim-t3-m1',
@@ -37,6 +49,7 @@ export const KIM_T3_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Biyobirikim',
     definition: 'Mikroplastik ve toksik maddelerin besin zincirinin üst basamaklarındaki canlılarda giderek yoğunlaşması.',
   },
+  ...KIM_T3_EK_MATCHING_PAIRS,
 ];
 
 export const KIM_T3_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -138,6 +151,7 @@ export const KIM_T3_K1_CONTENT: TopicContentData = {
       title: 'Biyoreaktör Yeşil Hidrojen Üretim Simülatörü',
       intro: 'Atık türü, sıcaklık ve pH değerini optimize ederek en yüksek H₂ verimini ve CO₂ tasarrufunu yakalayın.',
     },
+    ...KIM_T3_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -193,6 +207,7 @@ export const KIM_T3_K1_CONTENT: TopicContentData = {
         '$\\%50$ verimle $8 \\cdot 0{,}5 = 4\\text{ mol}$ $\\text{H}_2$ elde edilir. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...KIM_T3_K1_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T3_MATCHING_PAIRS,
   trueFalseCards: KIM_T3_TRUE_FALSE_CARDS,
@@ -258,6 +273,7 @@ export const KIM_T3_K2_CONTENT: TopicContentData = {
       title: 'Nano Ölçek Yüzey Alanı/Hacim Karşılaştırıcısı',
       intro: 'Bölme sayısını artırarak toplam hacim sabitken yüzey alanının ve kimyasal etkinliğin nasıl fırladığını görün.',
     },
+    ...KIM_T3_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -319,6 +335,7 @@ export const KIM_T3_K2_CONTENT: TopicContentData = {
         'Doğru cevap B şıkkıdır.',
       ],
     },
+    ...KIM_T3_K2_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T3_MATCHING_PAIRS,
   trueFalseCards: KIM_T3_TRUE_FALSE_CARDS,
@@ -383,6 +400,7 @@ export const KIM_T3_K3_CONTENT: TopicContentData = {
       title: 'Mikroplastik Parçalanma ve Besin Zinciri Biyobirikim Haritası',
       intro: 'UV aşındırma yıllarını ilerleterek besin zincirindeki biyobirikimi ve plastik azaltım senaryosunun etkisini inceleyin.',
     },
+    ...KIM_T3_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -438,6 +456,7 @@ export const KIM_T3_K3_CONTENT: TopicContentData = {
         'Doğru cevap B şıkkıdır.',
       ],
     },
+    ...KIM_T3_K3_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T3_MATCHING_PAIRS,
   trueFalseCards: KIM_T3_TRUE_FALSE_CARDS,
@@ -564,6 +583,7 @@ export const KIM_T3_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Doğru cevap B şıkkıdır.',
     ],
   },
+  ...KIM_T3_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const KIM_T3_PAROLLA_ITEMS: ParollaItem[] = [
@@ -637,4 +657,5 @@ export const KIM_T3_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['Yeşil', 'yesil', 'yesil hidrojen'],
     explanation: 'Yeşil hidrojen temiz enerji dönüşümünün temel yapı taşlarından biridir.',
   },
+  ...KIM_T3_EK_PAROLLA_ITEMS,
 ];

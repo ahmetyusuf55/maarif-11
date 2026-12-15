@@ -6,6 +6,18 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  MAT_T2_EK_MATCHING_PAIRS,
+  MAT_T2_EK_PAROLLA_ITEMS,
+  MAT_T2_EK_UNIT_EXAM_QUESTIONS,
+  MAT_T2_K1_EK_BLOCKS,
+  MAT_T2_K1_EK_QUESTIONS,
+  MAT_T2_K2_EK_BLOCKS,
+  MAT_T2_K2_EK_QUESTIONS,
+  MAT_T2_K3_EK_BLOCKS,
+  MAT_T2_K3_EK_QUESTIONS,
+} from './tema-2-geometri.ek.data';
+
 export const MAT_T2_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'mat-t2-m1',
@@ -37,6 +49,7 @@ export const MAT_T2_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Düzgün Çokgen',
     definition: 'Tüm kenar uzunlukları ve tüm iç/dış açıları birbirine eşit olan dışbükey çokgen.',
   },
+  ...MAT_T2_EK_MATCHING_PAIRS,
 ];
 
 export const MAT_T2_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -137,6 +150,7 @@ export const MAT_T2_K1_CONTENT: TopicContentData = {
       title: 'Dinamik Dörtgen ve Köşegen Alan Stüdyosu',
       intro: 'Dörtgenin köşelerini sürükleyerek Varignon paralelkenarını ve alan bağıntısını test edin.',
     },
+    ...MAT_T2_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -184,6 +198,7 @@ export const MAT_T2_K1_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...MAT_T2_K1_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T2_MATCHING_PAIRS,
   trueFalseCards: MAT_T2_TRUE_FALSE_CARDS,
@@ -249,6 +264,7 @@ export const MAT_T2_K2_CONTENT: TopicContentData = {
       title: 'Özel Dörtgen Dönüşüm ve Hiyerarşi Tahtası',
       intro: 'Kenar ve açı kısıtlarını açıp kapatarak özel dörtgenler arası geçişi inceleyin.',
     },
+    ...MAT_T2_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -295,6 +311,7 @@ export const MAT_T2_K2_CONTENT: TopicContentData = {
         'Doğru cevap B şıkkıdır.',
       ],
     },
+    ...MAT_T2_K2_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T2_MATCHING_PAIRS,
   trueFalseCards: MAT_T2_TRUE_FALSE_CARDS,
@@ -359,6 +376,7 @@ export const MAT_T2_K3_CONTENT: TopicContentData = {
       title: 'Çokgen Üçgenleme ve İçbükey/Dışbükey Analizörü',
       intro: 'Kenar sayısını değiştirerek (n-3) köşegeni ve (n-2) üçgensel bölgeyi gözlemleyin.',
     },
+    ...MAT_T2_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -406,6 +424,7 @@ export const MAT_T2_K3_CONTENT: TopicContentData = {
         'Doğru cevap D şıkkıdır.',
       ],
     },
+    ...MAT_T2_K3_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T2_MATCHING_PAIRS,
   trueFalseCards: MAT_T2_TRUE_FALSE_CARDS,
@@ -505,6 +524,7 @@ export const MAT_T2_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Doğru cevap C şıkkıdır.',
     ],
   },
+  ...MAT_T2_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const MAT_T2_PAROLLA_ITEMS: ParollaItem[] = [
@@ -578,4 +598,5 @@ export const MAT_T2_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['yamuk'],
     explanation: 'Yamuk, özel dörtgenler hiyerarşisinin en geniş paralel kenarlı sınıfıdır.',
   },
+  ...MAT_T2_EK_PAROLLA_ITEMS,
 ];

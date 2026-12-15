@@ -272,8 +272,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'MAT.11.1.1 - MAT.11.1.2',
           summary:
             'İki nicel değişkenli verilerin serpme diyagramı ve korelasyon ile çözümlenmesi; istatistiksel çıkarımların eleştirel değerlendirilmesi.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'mat-t1-k1',
@@ -284,7 +284,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Gerçek yaşam verileriyle serpme diyagramı oluşturma, bölgelere göre sayım oranı ve korelasyon katsayısı ile doğrusal ilişkiyi yorumlama.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'iki nicel değişken',
                 'serpme diyagramı',
@@ -324,7 +324,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'İlişkililik ile nedensellik farkını ayırt etme, örneklem yanlılığı ve eksen manipülasyonu içeren yanıltıcı grafikleri tespit etme.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'ilişkililik',
                 'nedensellik',
@@ -366,8 +366,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'MAT.11.2.1 - MAT.11.2.5',
           summary:
             'Üçgensel ayrıştırma ve varsayım kurma yoluyla dörtgenler, özel dörtgen hiyerarşisi ve çokgen özelliklerinin ispatı.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'mat-t2-k1',
@@ -378,7 +378,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Üçgen özelliklerinden hareketle dörtgenlerde açı, köşegen, Varignon paralelkenarı ve sinüslü alan bağıntılarının kanıtlanması.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'dörtgen',
                 'köşegen',
@@ -418,7 +418,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen, kare ve deltoidin kenar, açı ve köşegen ölçütlerine göre kapsama ilişkileri.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'yamuk',
                 'paralelkenar',
@@ -457,7 +457,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'İçbükey ve dışbükey çokgenlerin ayırt edilmesi, üçgenleme ile iç/dış açı toplamlarının ve düzgün çokgen alanlarının hesaplanması.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'dışbükey çokgen',
                 'içbükey çokgen',
@@ -499,8 +499,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'MAT.11.3.1 - MAT.11.3.2',
           summary:
             'Birim çember temelli trigonometrik referans fonksiyonlar, grafiksel dönüşümler ve periyodik denklem çözümleri.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'mat-t3-k1',
@@ -511,7 +511,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'sin, cos, tan ve cot referans fonksiyonlarının birim çember üzerindeki anlamı, periyot-genlik analizi ve öteleme/ölçekleme dönüşümleri.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'referans fonksiyon',
                 'sinüs',
@@ -554,7 +554,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Periyodik olayları modelleyen trigonometrik denklemlerin çözüm kümelerinin bulunması ve birim çember ile doğrulanması.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'trigonometrik denklem',
                 'çözüm kümesi',
@@ -594,8 +594,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'MAT.11.3.3 - MAT.11.3.6',
           summary:
             'Üstel büyüme-azalma modelleri, ters fonksiyon ilişkisiyle logaritmik fonksiyon ve üstel-logaritmik denklem/eşitsizlik çözümleri.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'mat-t4-k1',
@@ -606,7 +606,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'a^x ve e^x üstel fonksiyonlarının artanlık-azalanlık, bire birlik ve yatay asimptot özelliklerinin dönüşümlerle incelenmesi.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'üstel fonksiyon',
                 'büyüme',
@@ -646,7 +646,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'y = x doğrusuna göre simetri üzerinden logaritmik fonksiyonun tanımlanması, doğal/onluk logaritma ve taban değiştirme kuralları.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'logaritma',
                 'ters fonksiyon',
@@ -685,7 +685,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Tanım aralığı kısıtları ve taban değerine (a > 1 veya 0 < a < 1) bağlı eşitsizlik yönü gözetilerek denklem/eşitsizlik çözümü.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'üstel denklem',
                 'logaritmik denklem',
@@ -725,8 +725,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'MAT.11.3.7 - MAT.11.3.8',
           summary:
             'Fonksiyonların bileşkesi (f∘g ve g∘f) ile fonksiyonlarda dört işlemin tanım kümesi ve grafiksel temsillerinin incelenmesi.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'mat-t5-k1',
@@ -737,7 +737,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Ardışık fonksiyon uygulamalarının cebirsel ve grafiksel analizi; teklik-çiftlik, artanlık-azalanlık ve uç değer davranışlarının ispatı.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'bileşke fonksiyon',
                 'fog(x)',
@@ -777,7 +777,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'İki fonksiyonun ortak tanım kümesi üzerinde toplama, çıkarma, çarpma ve payda sıfırı hariç bölme işlemlerinin grafikle birleştirilmesi.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'fonksiyonlarda toplama',
                 'çıkarma',
@@ -839,8 +839,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'FİZ.11.1.1 - FİZ.11.1.12',
           summary:
             'Serbest düşme, iki boyutta sabit ivmeli hareket, Newton yasaları, sürtünme, limit hız ve düzgün çembersel hareketin kuvvet-ivme analizi.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'fiz-u1-k1',
@@ -851,7 +851,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Hava direncinin ihmal edildiği ortamda yer çekimi ivmesiyle düşen cisimlerin konum-zaman ve hız-zaman grafiklerinin modellenmesi.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'serbest düşme',
                 'yer çekimi ivmesi',
@@ -889,7 +889,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Atış hareketlerinin sabit yatay hız ve ivmeli düşey hız bileşenlerine ayrılarak menzil, maksimum yükseklik ve uçuş süresinin analizi.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'iki boyutta hareket',
                 'yatay bileşen',
@@ -930,7 +930,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Eylemsizlik, temel yasa ve etki-tepki çiftlerinin serbest cisim diyagramlarıyla çizilmesi ve sistem ivmesinin belirlenmesi.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'eylemsizlik',
                 'bileşke kuvvet',
@@ -970,7 +970,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Statik ve kinetik sürtünme kuvvetlerinin yüzey özelliklerine ve normal kuvvete bağlılığının grafiksel olarak incelenmesi.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'sürtünme kuvveti',
                 'statik sürtünme',
@@ -1008,7 +1008,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Akışkan ortamda hareket eden cisimlere etki eden direnç kuvvetinin ağırlığa eşitlenmesiyle oluşan limit hızın değişken analizi.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'limit hız',
                 'hava direnci',
@@ -1047,7 +1047,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Periyot, frekans, çizgisel-açısal hız, merkezcil ivme ve merkezcil kuvvet kavramlarıyla güvenli viraj ve dönen sistem analizi.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'düzgün çembersel hareket',
                 'periyot',
@@ -1092,8 +1092,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'FİZ.11.2.1 - FİZ.11.2.11',
           summary:
             'Elektrik alan ve Faraday kafesinden elektromanyetik kuvvet, elektrik motoru, indüksiyon akımı, AC ve transformatör teknolojilerine uzanan süreç.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'fiz-u2-k1',
@@ -1104,7 +1104,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Coulomb yasası ile yükler arası etkileşim, elektrik alan çizgileri ve iletken kabuklarda elektrostatik koruma ilkesi.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'Coulomb kuvveti',
                 'elektrik alan',
@@ -1143,7 +1143,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Akım geçen düz tel ve bobinin oluşturduğu manyetik alan, sağ el kuralı ve manyetik torkla çalışan elektrik motorları.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'manyetik alan',
                 'akım geçen düz tel',
@@ -1183,7 +1183,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Faraday ve Lenz yasalarıyla manyetik akı değişiminden indüksiyon emk üretimi, jeneratörler ve sinüzoidal alternatif akım.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'manyetik akı',
                 'indüksiyon emk',
@@ -1222,7 +1222,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Primer ve sekonder sarım sayılarına göre alternatif gerilimin yükseltilip alçaltılması ve uzun mesafeli güç iletimindeki verimlilik.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'transformatör',
                 'primer bobin',
@@ -1264,8 +1264,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'FİZ.11.3.1 - FİZ.11.3.10',
           summary:
             'Aydınlanma fotometrisi, düzlem/küresel aynalarda yansıma, Snell kırılma yasası, fiber optik tam yansıma, prizmalar ve merceklerde görüntü.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'fiz-u3-k1',
@@ -1276,7 +1276,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Candela, lümen ve lüks birimlerinin ayrımı; uzaklık ve gelme açısına bağlı yüzey aydınlanma şiddeti hesaplamaları.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'ışık şiddeti (candela)',
                 'ışık akısı (lümen)',
@@ -1310,7 +1310,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Yansıma yasaları, görüş alanı ve çukur/tümsek aynalarda özel ışın çizimleriyle gerçek-sanal görüntü özelliklerinin analizi.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'yansıma yasaları',
                 'düzlem ayna',
@@ -1351,7 +1351,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Snell kırılma yasası, farklı ortamlarda görünür derinlik değişimi, sınır açısı ve tam yansımaya dayalı fiber optik iletim.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'kırıcılık indisi',
                 'Snell yasası',
@@ -1390,7 +1390,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Işık prizmasında renk ayrımı ve tam yansıma ile ince/kalın kenarlı merceklerde odaklanma ve görüntü oluşumunun incelenmesi.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'ışık prizması',
                 'renklere ayrılma',
@@ -1456,8 +1456,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'KİM.11.1.1 - KİM.11.1.8',
           summary:
             'Fiziksel-kimyasal enerji değişimleri, bağ enerjisi ve oluşum entalpileri, çarpışma teorisi ve tepkime hızına etki eden faktörler.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'kim-t1-k1',
@@ -1468,7 +1468,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Endotermik/ekzotermik olaylar, yanma entalpisi üzerinden yakıt verimliliği ve enerji kaynaklarının çevresel etkilerinin karşılaştırılması.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'endotermik',
                 'ekzotermik',
@@ -1508,7 +1508,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Kırılan ve oluşan kimyasal bağ enerjileri ile standart oluşum entalpilerinden ΔH° tepkime ısısının hesaplanması.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'bağ enerjisi',
                 'bağ kırılması',
@@ -1545,7 +1545,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Etkin çarpışma şartları, eşik enerjisi (Ea), aktifleşmiş kompleks ve derişim-zaman verilerinden ortalama tepkime hızı hesabı.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'çarpışma teorisi',
                 'etkin çarpışma',
@@ -1584,7 +1584,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Derişim, sıcaklık, temas yüzeyi ve katalizörün hız sabiti k üzerindeki etkisinin deneysel başlangıç hızı tablolarıyla çözümlenmesi.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'tepken cinsi',
                 'derişim',
@@ -1629,8 +1629,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'KİM.11.2.1 - KİM.11.2.14',
           summary:
             'Dinamik kimyasal denge, Le Chatelier ilkesi, asit-baz teorileri ve pH, titrasyon eğrileri ile az çözünen tuzlarda Kçç çözünürlük dengesi.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'kim-t2-k1',
@@ -1641,7 +1641,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'İleri ve geri hız eşitliğiyle kurulan dinamik denge, derişimler cinsinden denge sabiti Kc ve Qc ile yön tayini.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'tersinir tepkime',
                 'dinamik denge',
@@ -1679,7 +1679,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Derişim, hacim-basınç, sıcaklık ve katalizör etkilerinin Le Chatelier ilkesi ve Haber-Bosch amonyak sentezi bağlamında analizi.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'Le Chatelier ilkesi',
                 'derişim etkisi',
@@ -1719,7 +1719,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Arrhenius ve Brønsted-Lowry konjuge asit-baz çiftleri, suyun otoiyonizasyonu ile kuvvetli/zayıf asit-baz pH hesaplamaları.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'suyun otoiyonizasyonu (Ksu)',
                 'Arrhenius teorisi',
@@ -1761,7 +1761,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Kuvvetli asit-baz titrasyonlarında eşdeğerlik noktası ve indikatör seçimi; günlük asidik-bazik ürünlerde güvenli kullanım bilinci.',
               estimatedMinutes: 35,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'nötralleşme',
                 'titrasyon',
@@ -1801,7 +1801,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Az çözünen iyonik katıların çözünürlük çarpımı (Kçç), çökelme şartı ve sıcaklık ile ortak iyonun molar çözünürlüğe etkisi.',
               estimatedMinutes: 30,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'az çözünen tuz',
                 'molar çözünürlük',
@@ -1843,8 +1843,8 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'KİM.11.3.1 - KİM.11.3.3',
           summary:
             'Evsel atıklardan yeşil hidrojen üretimi, nanoteknolojik ürünlerin fayda-risk dengesi ve mikro/nanoplastik kirliliği.',
-          unitExamQuestionCount: 6,
-          parollaWordCount: 10,
+          unitExamQuestionCount: 20,
+          parollaWordCount: 20,
           topics: [
             {
               id: 'kim-t3-k1',
@@ -1855,7 +1855,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Organik evsel atıkların oksijensiz fermantasyonla temiz yeşil hidrojen yakıtına dönüştürülmesi ve karbon ayak izi azaltımı.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'yeşil hidrojen',
                 'fermantasyon',
@@ -1894,7 +1894,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Nanometre ölçeğinde artan yüzey alanı/hacim oranının tıp, tekstil ve enerjideki uygulamaları ile nanotoksisite riskleri.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'nanometre',
                 'nanoteknoloji',
@@ -1932,7 +1932,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Birincil ve ikincil mikro/nanoplastiklerin ekosistemlerdeki parçalanma süreci, besin zincirinde biyobirikimi ve sürdürülebilir alternatifler.',
               estimatedMinutes: 25,
-              quizCount: 3,
+              quizCount: 12,
               keyConcepts: [
                 'mikroplastik',
                 'nanoplastik',
@@ -1997,7 +1997,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'BİY.11.1.1 - BİY.11.1.12',
           summary:
             'Bitkisel hareket ve hormonlar, duyu reseptörleri ve impuls iletimi, sinir sistemi, destek-hareket mekanizması ile bağışıklık ve alerji yanıtları.',
-          unitExamQuestionCount: 16,
+          unitExamQuestionCount: 20,
           parollaWordCount: 22,
           topics: [
             {
@@ -2009,7 +2009,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Bitkisel hormonların (oksin vb.) düzenleyici rolleri ile uyaran yönüne bağlı tropizma ve turgor temelli nasti hareketlerinin analizi.',
               estimatedMinutes: 35,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'uyaran',
                 'tepki',
@@ -2055,7 +2055,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Reseptör çeşitleri, nöronda aksiyon potansiyeli ve atlamalı impuls iletimi, sinaptik aktarım ve duyu organlarının çalışma mekanizmaları.',
               estimatedMinutes: 35,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'reseptör',
                 'fotoreseptör',
@@ -2102,7 +2102,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Canlılarda sinir sistemi organizasyonu, merkezi ve çevresel sinir sistemi bölümleri ile omurilik refleks yayının incelenmesi.',
               estimatedMinutes: 35,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'ağsı sinir sistemi',
                 'merdiven sinir sistemi',
@@ -2145,7 +2145,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Kemik, kıkırdak ve eklem yapılarıyla antagonist kasların çalışması; Huxley kayan iplikler hipoteziyle sarkomer kasılma modeli.',
               estimatedMinutes: 30,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'iskelet',
                 'kemik doku',
@@ -2191,7 +2191,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Savunma hatları, B ve T lenfositleriyle aktif/pasif bağışıklık, aşı-serum farkı ile histamin temelli alerji mekanizması.',
               estimatedMinutes: 30,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'doğal bağışıklık',
                 'kazanılmış bağışıklık',
@@ -2241,7 +2241,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
           outcomesRange: 'BİY.11.2.1 - BİY.11.2.10',
           summary:
             'Geri bildirim mekanizmaları ile sinir, endokrin, dolaşım, solunum ve boşaltım sistemlerinin iç dengeyi koruyan eş güdümlü çalışması.',
-          unitExamQuestionCount: 16,
+          unitExamQuestionCount: 20,
           parollaWordCount: 22,
           topics: [
             {
@@ -2253,7 +2253,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Farklı canlılarda iç denge yapıları (kontraktil koful, stoma) ile negatif ve pozitif geri bildirim döngülerinin karşılaştırılması.',
               estimatedMinutes: 30,
-              quizCount: 8,
+              quizCount: 12,
               keyConcepts: [
                 'homeostazi',
                 'iç denge',
@@ -2295,7 +2295,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Hipotalamus-hipofiz ekseni, otonom sinirler ve hormonların (insülin, glukagon, tiroksin, ADH) kan şekeri ve metabolizma dengesi.',
               estimatedMinutes: 35,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'hipotalamus',
                 'otonom sinir sistemi',
@@ -2340,7 +2340,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Kalp döngüsü, damarlarda kan basıncı, Starling hipotezine göre kılcal damar madde alışverişi ve lenf sisteminin ödem önleyici görevi.',
               estimatedMinutes: 35,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'kalp döngüsü',
                 'kan basıncı',
@@ -2382,7 +2382,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Alveol gaz değişimi, hemoglobin ve bikarbonat taşınımı ile kan CO2/pH değişimlerinin omurilik soğanı üzerinden solunum hızını düzenlemesi.',
               estimatedMinutes: 30,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'diyafram',
                 'alveol',
@@ -2423,7 +2423,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Nefronlarda süzülme, geri emilim ve salgılama basamaklarıyla su, elektrolit, pH ve azotlu atık (üre) dengesinin sağlanması.',
               estimatedMinutes: 30,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'böbrek',
                 'nefron',
@@ -2467,7 +2467,7 @@ export const CURRICULUM_INDEX: CurriculumIndex = {
               summary:
                 'Sinir, endokrin, dolaşım, solunum ve boşaltım sistemlerinin bütüncül eş güdümü; diyabet, hipertansiyon ve böbrek yetmezliği vakaları.',
               estimatedMinutes: 30,
-              quizCount: 10,
+              quizCount: 12,
               keyConcepts: [
                 'eş güdüm',
                 'homeostazi bozukluğu',

@@ -6,6 +6,18 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  MAT_T4_EK_MATCHING_PAIRS,
+  MAT_T4_EK_PAROLLA_ITEMS,
+  MAT_T4_EK_UNIT_EXAM_QUESTIONS,
+  MAT_T4_K1_EK_BLOCKS,
+  MAT_T4_K1_EK_QUESTIONS,
+  MAT_T4_K2_EK_BLOCKS,
+  MAT_T4_K2_EK_QUESTIONS,
+  MAT_T4_K3_EK_BLOCKS,
+  MAT_T4_K3_EK_QUESTIONS,
+} from './tema-4-ustel-logaritma.ek.data';
+
 export const MAT_T4_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'mat-t4-m1',
@@ -37,6 +49,7 @@ export const MAT_T4_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Taban Değiştirme Kuralı',
     definition: 'logₐ(b) ifadesini istenen pozitif c ≠ 1 tabanında log_c(b) / log_c(a) olarak yazma kuralı.',
   },
+  ...MAT_T4_EK_MATCHING_PAIRS,
 ];
 
 export const MAT_T4_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -137,6 +150,7 @@ export const MAT_T4_K1_CONTENT: TopicContentData = {
       title: 'Üstel Büyüme-Azalma ve Dönüşüm Laboratuvarı',
       intro: 'Taban a değerini 0 < a < 1 ve a > 1 aralıklarında değiştirerek eğri davranışını gözlemleyin.',
     },
+    ...MAT_T4_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -188,6 +202,7 @@ export const MAT_T4_K1_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...MAT_T4_K1_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T4_MATCHING_PAIRS,
   trueFalseCards: MAT_T4_TRUE_FALSE_CARDS,
@@ -253,6 +268,7 @@ export const MAT_T4_K2_CONTENT: TopicContentData = {
       title: 'Üstel-Logaritma (y = x) Ayna Simetrisi ve Ölçek Labı',
       intro: 'aˣ ve logₐ(x) grafiklerinin y = x doğrusuna göre katlanarak çakışmasını izleyin.',
     },
+    ...MAT_T4_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -298,6 +314,7 @@ export const MAT_T4_K2_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...MAT_T4_K2_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T4_MATCHING_PAIRS,
   trueFalseCards: MAT_T4_TRUE_FALSE_CARDS,
@@ -363,6 +380,7 @@ export const MAT_T4_K3_CONTENT: TopicContentData = {
       title: 'Logaritmik Eşitsizlik ve Tanım Aralığı Görselleştiricisi',
       intro: 'Tabanı 1’den büyük ve küçük seçerek çözüm bölgesinin nasıl değiştiğini gözlemleyin.',
     },
+    ...MAT_T4_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -409,6 +427,7 @@ export const MAT_T4_K3_CONTENT: TopicContentData = {
         '$0{,}5 < x \\le 5$ aralığındaki tam sayılar $\\{1, 2, 3, 4, 5\\}$ olup 5 tanedir. Doğru cevap C şıkkıdır.',
       ],
     },
+    ...MAT_T4_K3_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T4_MATCHING_PAIRS,
   trueFalseCards: MAT_T4_TRUE_FALSE_CARDS,
@@ -506,6 +525,7 @@ export const MAT_T4_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Kesişim $(-1, 2)$ olur. Doğru cevap A şıkkıdır.',
     ],
   },
+  ...MAT_T4_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const MAT_T4_PAROLLA_ITEMS: ParollaItem[] = [
@@ -579,4 +599,5 @@ export const MAT_T4_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['yarılanma süresi', 'yarilanma suresi', 'yarı ömür'],
     explanation: 'Üstel azalma modellerinde (1/2)^(t/T) çarpanıyla ifade edilir.',
   },
+  ...MAT_T4_EK_PAROLLA_ITEMS,
 ];

@@ -6,6 +6,20 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  KIM_T1_EK_MATCHING_PAIRS,
+  KIM_T1_EK_PAROLLA_ITEMS,
+  KIM_T1_EK_UNIT_EXAM_QUESTIONS,
+  KIM_T1_K1_EK_BLOCKS,
+  KIM_T1_K1_EK_QUESTIONS,
+  KIM_T1_K2_EK_BLOCKS,
+  KIM_T1_K2_EK_QUESTIONS,
+  KIM_T1_K3_EK_BLOCKS,
+  KIM_T1_K3_EK_QUESTIONS,
+  KIM_T1_K4_EK_BLOCKS,
+  KIM_T1_K4_EK_QUESTIONS,
+} from './tema-1-etkilesim.ek.data';
+
 export const KIM_T1_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'kim-t1-m1',
@@ -37,6 +51,7 @@ export const KIM_T1_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Katalizör',
     definition: 'Tepkimede harcanmadan alternatif bir yol açıp aktifleşme enerjisini düşürerek tepkimeyi hızlandıran madde.',
   },
+  ...KIM_T1_EK_MATCHING_PAIRS,
 ];
 
 export const KIM_T1_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -138,6 +153,7 @@ export const KIM_T1_K1_CONTENT: TopicContentData = {
       title: 'Sanal Kalorimetre ve Yakıt Enerjisi Laboratuvarı',
       intro: 'Metan, etanol ve hidrojen yakıtlarını yakarak su sıcaklığı artışını ve kJ/g verimini kıyaslayın.',
     },
+    ...KIM_T1_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -187,6 +203,7 @@ export const KIM_T1_K1_CONTENT: TopicContentData = {
         '$Q = m \\cdot c \\cdot \\Delta T = 200 \\cdot 4{,}2 \\cdot 15 = 12600\\text{ J} = 12{,}6\\text{ kJ}$. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...KIM_T1_K1_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T1_MATCHING_PAIRS,
   trueFalseCards: KIM_T1_TRUE_FALSE_CARDS,
@@ -252,6 +269,7 @@ export const KIM_T1_K2_CONTENT: TopicContentData = {
       title: 'Bağ Kırılma-Oluşma ve Entalpi Hesaplama Stüdyosu',
       intro: 'Bağları kırıp yeniden oluşturarak potansiyel enerji basamaklarının ΔH değerini nasıl oluşturduğunu görün.',
     },
+    ...KIM_T1_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -296,6 +314,7 @@ export const KIM_T1_K2_CONTENT: TopicContentData = {
         '$\\Delta H = 2253 - 2346 = -93\\text{ kJ}$. Doğru cevap A şıkkıdır.',
       ],
     },
+    ...KIM_T1_K2_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T1_MATCHING_PAIRS,
   trueFalseCards: KIM_T1_TRUE_FALSE_CARDS,
@@ -360,6 +379,7 @@ export const KIM_T1_K3_CONTENT: TopicContentData = {
       title: 'Alt Mikro Çarpışma Odası ve Ortalama Hız Grafiği',
       intro: 'Tanecik kinetik enerjisini değiştirerek hangi çarpışmaların etkin olup ürüne dönüştüğünü inceleyin.',
     },
+    ...KIM_T1_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -415,6 +435,7 @@ export const KIM_T1_K3_CONTENT: TopicContentData = {
         '$r_{\\text{N}_2\\text{O}_5} = 0{,}030\\text{ M/s}$ ve $r_{\\text{NO}_2} = 0{,}060\\text{ M/s}$. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...KIM_T1_K3_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T1_MATCHING_PAIRS,
   trueFalseCards: KIM_T1_TRUE_FALSE_CARDS,
@@ -480,6 +501,7 @@ export const KIM_T1_K4_CONTENT: TopicContentData = {
       title: 'Katalizör, Sıcaklık ve Veri Tablosu Hız Laboratuvarı',
       intro: 'Sıcaklık, temas yüzeyi ve katalizör parametrelerini değiştirerek eşik enerjisini aşan tanecik dağılımını gözlemleyin.',
     },
+    ...KIM_T1_K4_EK_BLOCKS,
   ],
   questions: [
     {
@@ -535,6 +557,7 @@ export const KIM_T1_K4_CONTENT: TopicContentData = {
         'Sıcaklık, temas yüzeyi ve katalizör $k$’yi artırır. Doğru cevap D şıkkıdır.',
       ],
     },
+    ...KIM_T1_K4_EK_QUESTIONS,
   ],
   matchingPairs: KIM_T1_MATCHING_PAIRS,
   trueFalseCards: KIM_T1_TRUE_FALSE_CARDS,
@@ -655,6 +678,7 @@ export const KIM_T1_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Doğru cevap D şıkkıdır.',
     ],
   },
+  ...KIM_T1_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const KIM_T1_PAROLLA_ITEMS: ParollaItem[] = [
@@ -728,4 +752,5 @@ export const KIM_T1_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['temas', 'temas yuzeyi'],
     explanation: 'Temas yüzeyi arttıkça birim zamanda çarpışan tanecik sayısı ve k artar.',
   },
+  ...KIM_T1_EK_PAROLLA_ITEMS,
 ];

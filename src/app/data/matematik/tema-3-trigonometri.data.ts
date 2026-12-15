@@ -6,6 +6,16 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  MAT_T3_EK_MATCHING_PAIRS,
+  MAT_T3_EK_PAROLLA_ITEMS,
+  MAT_T3_EK_UNIT_EXAM_QUESTIONS,
+  MAT_T3_K1_EK_BLOCKS,
+  MAT_T3_K1_EK_QUESTIONS,
+  MAT_T3_K2_EK_BLOCKS,
+  MAT_T3_K2_EK_QUESTIONS,
+} from './tema-3-trigonometri.ek.data';
+
 export const MAT_T3_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'mat-t3-m1',
@@ -37,6 +47,7 @@ export const MAT_T3_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Trigonometrik Denklem',
     definition: 'Bilinmeyeni trigonometrik fonksiyonların içinde yer alan ve sonsuz periyodik köke sahip denklem.',
   },
+  ...MAT_T3_EK_MATCHING_PAIRS,
 ];
 
 export const MAT_T3_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -139,6 +150,7 @@ export const MAT_T3_K1_CONTENT: TopicContentData = {
       title: 'Birim Çember ve Trigonometrik Dönüşüm Stüdyosu',
       intro: 'Açıyı sürükleyerek birim çember üzerindeki sin, cos, tan, cot değerlerini canlı inceleyin.',
     },
+    ...MAT_T3_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -186,6 +198,7 @@ export const MAT_T3_K1_CONTENT: TopicContentData = {
         'Doğru cevap D şıkkıdır.',
       ],
     },
+    ...MAT_T3_K1_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T3_MATCHING_PAIRS,
   trueFalseCards: MAT_T3_TRUE_FALSE_CARDS,
@@ -251,6 +264,7 @@ export const MAT_T3_K2_CONTENT: TopicContentData = {
       title: 'Trigonometrik Denklem Kök Bulucu',
       intro: 'y = c yatay doğrusunu kaydırarak dalga grafiğiyle kesişen tüm periyodik kökleri inceleyin.',
     },
+    ...MAT_T3_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -303,6 +317,7 @@ export const MAT_T3_K2_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...MAT_T3_K2_EK_QUESTIONS,
   ],
   matchingPairs: MAT_T3_MATCHING_PAIRS,
   trueFalseCards: MAT_T3_TRUE_FALSE_CARDS,
@@ -413,6 +428,7 @@ export const MAT_T3_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Doğru cevap B şıkkıdır.',
     ],
   },
+  ...MAT_T3_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const MAT_T3_PAROLLA_ITEMS: ParollaItem[] = [
@@ -486,4 +502,5 @@ export const MAT_T3_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['tanjant', 'tan'],
     explanation: 'tan(x) = sin(x) / cos(x) şeklinde tanımlanır.',
   },
+  ...MAT_T3_EK_PAROLLA_ITEMS,
 ];

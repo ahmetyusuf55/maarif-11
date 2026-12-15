@@ -28,8 +28,8 @@ test('all 6 Biyoloji 2. Tema (Homeostazi) topics load dynamically via loadTopicD
       assert.equal(result.data.id, topicId);
       assert.ok(result.data.blocks.length >= 6, `${topicId} zengin içerik bloklarına sahip olmalı`);
       assert.ok(
-        (result.data.questions?.length ?? 0) >= 8,
-        `${topicId} en az 8 konu sorusu içermeli`,
+        (result.data.questions?.length ?? 0) >= 12,
+        `${topicId} en az 12 konu sorusu içermeli`,
       );
       assert.ok(
         (result.data.matchingPairs?.length ?? 0) >= 6,
@@ -76,7 +76,7 @@ test('every Biyoloji 2. Tema topic includes misconception warning, daily-life in
 test('all Biyoloji 2. Tema topic quizzes and unit exam questions satisfy integrity and coverage rules', () => {
   for (const topicId of BIYO_T2_TOPIC_IDS) {
     const questions = BIYO_T2_TOPICS_BY_ID[topicId].questions ?? [];
-    assert.ok(questions.length >= 8, `${topicId} en az 8 soruya sahip olmalı`);
+    assert.ok(questions.length >= 12, `${topicId} en az 12 soruya sahip olmalı`);
 
     const difficulties = new Set(questions.map((q) => q.difficulty));
     assert.equal(difficulties.has('temel'), true, `${topicId} temel soru içermeli`);
@@ -94,7 +94,7 @@ test('all Biyoloji 2. Tema topic quizzes and unit exam questions satisfy integri
     }
   }
 
-  assert.ok(BIYO_T2_UNIT_EXAM_QUESTIONS.length >= 15, 'Ünite değerlendirmesi en az 15 soru olmalı');
+  assert.ok(BIYO_T2_UNIT_EXAM_QUESTIONS.length >= 20, 'Ünite değerlendirmesi en az 20 soru olmalı');
   const coveredTopics = new Set(BIYO_T2_UNIT_EXAM_QUESTIONS.map((q) => q.topicId));
   assert.equal(coveredTopics.size, 6, 'Ünite sınavı 2. Temanın tüm 6 konusunu kapsamalı');
 

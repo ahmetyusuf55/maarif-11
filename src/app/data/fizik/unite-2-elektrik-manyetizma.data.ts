@@ -6,6 +6,20 @@ import type {
 } from '../../core/models/curriculum.models';
 import type { TopicContentData } from '../curriculum-index';
 
+import {
+  FIZ_U2_EK_MATCHING_PAIRS,
+  FIZ_U2_EK_PAROLLA_ITEMS,
+  FIZ_U2_EK_UNIT_EXAM_QUESTIONS,
+  FIZ_U2_K1_EK_BLOCKS,
+  FIZ_U2_K1_EK_QUESTIONS,
+  FIZ_U2_K2_EK_BLOCKS,
+  FIZ_U2_K2_EK_QUESTIONS,
+  FIZ_U2_K3_EK_BLOCKS,
+  FIZ_U2_K3_EK_QUESTIONS,
+  FIZ_U2_K4_EK_BLOCKS,
+  FIZ_U2_K4_EK_QUESTIONS,
+} from './unite-2-elektrik-manyetizma.ek.data';
+
 export const FIZ_U2_MATCHING_PAIRS: MatchingPair[] = [
   {
     id: 'fiz-u2-m1',
@@ -37,6 +51,7 @@ export const FIZ_U2_MATCHING_PAIRS: MatchingPair[] = [
     concept: 'Transformatör',
     definition: 'Elektromanyetik indüksiyonla alternatif gerilimi (AC) yükselten veya alçaltan düzenek.',
   },
+  ...FIZ_U2_EK_MATCHING_PAIRS,
 ];
 
 export const FIZ_U2_TRUE_FALSE_CARDS: TrueFalseCard[] = [
@@ -138,6 +153,7 @@ export const FIZ_U2_K1_CONTENT: TopicContentData = {
       title: 'Elektrik Alan Haritası ve Faraday Kafesi Testi',
       intro: 'Yükleri sürükleyerek alan çizgilerini ve Faraday kafesi içindeki sıfır alanı inceleyin.',
     },
+    ...FIZ_U2_K1_EK_BLOCKS,
   ],
   questions: [
     {
@@ -188,6 +204,7 @@ export const FIZ_U2_K1_CONTENT: TopicContentData = {
         '$6 - x = 2x \\implies 3x = 6 \\implies x = 2\\text{ m}$. Doğru cevap B şıkkıdır.',
       ],
     },
+    ...FIZ_U2_K1_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U2_MATCHING_PAIRS,
   trueFalseCards: FIZ_U2_TRUE_FALSE_CARDS,
@@ -252,6 +269,7 @@ export const FIZ_U2_K2_CONTENT: TopicContentData = {
       title: 'Elektromıknatıs ve Basit Elektrik Motoru Laboratuvarı',
       intro: 'Akım yönü ve sarım sayısını değiştirerek bobin kutuplaşmasını ve motor dönüşünü izleyin.',
     },
+    ...FIZ_U2_K2_EK_BLOCKS,
   ],
   questions: [
     {
@@ -296,6 +314,7 @@ export const FIZ_U2_K2_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...FIZ_U2_K2_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U2_MATCHING_PAIRS,
   trueFalseCards: FIZ_U2_TRUE_FALSE_CARDS,
@@ -361,6 +380,7 @@ export const FIZ_U2_K3_CONTENT: TopicContentData = {
       title: 'Faraday İndüksiyon Bobini ve AC Jeneratör',
       intro: 'Mıknatıs hızını ve sarım sayısını değiştirerek galvanometre sapmasını ve AC dalgasını inceleyin.',
     },
+    ...FIZ_U2_K3_EK_BLOCKS,
   ],
   questions: [
     {
@@ -417,6 +437,7 @@ export const FIZ_U2_K3_CONTENT: TopicContentData = {
         'Doğru cevap C şıkkıdır.',
       ],
     },
+    ...FIZ_U2_K3_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U2_MATCHING_PAIRS,
   trueFalseCards: FIZ_U2_TRUE_FALSE_CARDS,
@@ -481,6 +502,7 @@ export const FIZ_U2_K4_CONTENT: TopicContentData = {
       title: 'Transformatör ve Güç İletim Hattı Tezgahı',
       intro: 'Sarım sayılarını ve AC/DC anahtarını değiştirerek çıkış gerilimini test edin.',
     },
+    ...FIZ_U2_K4_EK_BLOCKS,
   ],
   questions: [
     {
@@ -525,6 +547,7 @@ export const FIZ_U2_K4_CONTENT: TopicContentData = {
         '$P_s = V_s \\cdot I_s \\implies 400 = 100 \\cdot I_s \\implies I_s = 4\\text{ A}$. Doğru cevap C şıkkıdır.',
       ],
     },
+    ...FIZ_U2_K4_EK_QUESTIONS,
   ],
   matchingPairs: FIZ_U2_MATCHING_PAIRS,
   trueFalseCards: FIZ_U2_TRUE_FALSE_CARDS,
@@ -639,6 +662,7 @@ export const FIZ_U2_UNIT_EXAM_QUESTIONS: QuizQuestion[] = [
       'Isı kaybı $I^2 R$ ile orantılı olduğundan $(1/10)^2 = 1/100$’üne düşer. Doğru cevap C şıkkıdır.',
     ],
   },
+  ...FIZ_U2_EK_UNIT_EXAM_QUESTIONS,
 ];
 
 export const FIZ_U2_PAROLLA_ITEMS: ParollaItem[] = [
@@ -712,4 +736,5 @@ export const FIZ_U2_PAROLLA_ITEMS: ParollaItem[] = [
     acceptedAnswers: ['transformatör', 'transformator', 'trafo'],
     explanation: 'V_p / V_s = N_p / N_s oranıyla çalışır.',
   },
+  ...FIZ_U2_EK_PAROLLA_ITEMS,
 ];
