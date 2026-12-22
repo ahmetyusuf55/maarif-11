@@ -2,7 +2,7 @@
 
 Bu depo, **11. Sınıf Türkiye Yüzyılı Maarif Modeli** Sayısal çekirdek programındaki **Matematik, Fizik, Kimya ve Biyoloji** derslerini kapsayan, tarayıcıda çalışan interaktif bir eğitim platformudur. Öğrenci; konu anlatımlarını okur, formül ve tabloları inceler, etkileşimli simülasyonlarla deney yapar, konu ve ünite testleri çözer ve kelime oyunu ile kavram eşleştirme oyunlarıyla pekiştirme yapar. İlerlemesi tarayıcıda (localStorage) tutulur.
 
-> **Not:** Bu README, depo kaynak kodu okunarak hazırlanmıştır (statik inceleme). Uygulama çalıştırılmamış ve testler koşturulmamıştır. Depoda bir `README` bulunmadığı için bu belge sıfırdan yazılmıştır.
+
 
 ---
 
